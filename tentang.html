@@ -1,0 +1,43 @@
+---
+layout: default
+title: Tentang Aku
+description: Agus, pekerja harian yang lagi belajar pakai AI buat bikin konten, semuanya dari HP.
+permalink: /tentang/
+menu: tentang
+---
+<div class="wadah halaman tentang">
+  <header class="tentang-kepala">
+    <div class="kaca kaca-kecil">
+      <div class="kaca-isi">
+        {% if site.data.pengaturan.foto.size > 0 %}<img src="{{ site.data.pengaturan.foto | relative_url }}" alt="Foto {{ site.author }}">
+        {% else %}<div class="foto-kosong">{% include ikon.html n='orang' %}<span>Fotomu di sini</span></div>{% endif %}
+      </div>
+    </div>
+    <div>
+      <h1>Halo, aku Agus<span class="titik" aria-hidden="true"></span></h1>
+      <p class="peran">Pekerja harian yang lagi belajar pakai AI buat bikin konten, semuanya dari HP.</p>
+    </div>
+  </header>
+
+  <div class="isi-tulisan">
+    <h2>Ceritaku</h2>
+    <p>Sehari-hari aku kerja harian, kadang di kebun kelapa. Jadwalnya nggak tentu, jadi belajarnya curi-curi waktu di sela kerja.</p>
+    <p>Aku suka teknologi dari dulu. Waktu kenal AI, aku penasaran: bisa nggak orang biasa seperti aku bikin konten yang bagus cuma pakai HP?</p>
+
+    <h2>Kenapa website ini ada</h2>
+    <p>Banyak tutorial AI pakai istilah susah dan laptop mahal. Di sini aku tulis apa adanya: alat yang aku coba, langkahnya, hasilnya, dan yang gagal. Biar kamu nggak perlu bingung sendirian.</p>
+
+    <h2>Yang bisa kamu harapkan</h2>
+    <ul class="daftar-centang">
+      <li>Catatan baru tiap minggu, ditulis dari pengalaman sendiri</li>
+      <li>Alat gratis diutamakan, yang bayar selalu ditandai</li>
+      <li>Bahasa santai, istilah teknis dijelaskan</li>
+    </ul>
+  </div>
+
+  <aside class="panel-ajak">
+    <h2>Yuk ngobrol</h2>
+    <p>Gabung grup Telegram buat tanya, cerita, atau pamer hasil konten AI-mu.</p>
+    {% include tombol-telegram.html %}
+  </aside>
+</div>

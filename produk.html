@@ -1,0 +1,40 @@
+---
+layout: default
+title: Produk
+description: Panduan dan paket prompt dari Agus untuk belajar bikin konten pakai AI.
+permalink: /produk/
+menu: produk
+---
+{% assign daftar = site.produk | sort: "urutan" %}
+<div class="wadah halaman produk">
+  <header class="halaman-kepala">
+    <h1>Produk</h1>
+    <p>Panduan dan paket prompt dari catatan belajarku. Yang gratis tetap banyak, ini buat kamu yang mau lebih cepat.</p>
+  </header>
+
+  <div class="daftar-produk">
+  {% for p in daftar %}
+    <article class="kartu-produk">
+      {% if p.gambar %}<img class="produk-gambar" src="{{ p.gambar | relative_url }}" alt="{{ p.title }}" loading="lazy">
+      {% else %}<div class="produk-gambar kosong">{% include ikon.html n="tas" %}</div>{% endif %}
+      <div class="produk-isi">
+        <h2>{{ p.title }}</h2>
+        <p>{{ p.deskripsi }}</p>
+        <div class="produk-bawah">
+          <span class="harga{% if p.harga == 'Gratis' %} gratis{% endif %}">{{ p.harga }}</span>
+          {% if p.link.size > 0 %}<a class="tombol utama" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.tombol | default: "Beli" }}{% include ikon.html n="panah" %}</a>
+          {% else %}<span class="tombol segera">Segera hadir</span>{% endif %}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+
+  <p class="kecil catatan-bayar">Tombol beli membuka halaman bayar layanan jualan (bisa QRIS). Pembayaran dan pengiriman file diurus di sana, bukan di website ini.</p>
+
+  <aside class="panel-ajak">
+    <h2>Bingung pilih yang mana?</h2>
+    <p>Tanya dulu di grup Telegram. Mulai dari yang gratis juga nggak apa-apa.</p>
+    {% include tombol-telegram.html %}
+  </aside>
+</div>

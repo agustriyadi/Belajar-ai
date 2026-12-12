@@ -1,0 +1,117 @@
+# Pengaturan Pages CMS: "formulir" untuk menulis catatan dari HP tanpa menyentuh kode.
+# Dokumentasi: https://pagescms.org/docs/configuration/
+
+media:
+  input: assets/gambar
+  output: /assets/gambar
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: catatan
+    label: Catatan
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    fields:
+      - name: title
+        label: Judul
+        type: string
+        required: true
+      - name: label
+        label: Topik
+        type: select
+        required: true
+        options:
+          values: [Alat AI, Resep Prompt, Praktik Konten]
+      - name: description
+        label: Ringkasan (1 kalimat, tampil di kartu dan Google)
+        type: text
+      - name: gambar
+        label: Screenshot utama (di bawah 200 KB)
+        type: image
+      - name: alt_gambar
+        label: Isi screenshot dalam kata-kata (untuk pembaca layar)
+        type: string
+      - name: body
+        label: Isi catatan
+        type: rich-text
+        default: |
+          ## Apa yang aku coba
+
+          ## Alat yang dipakai
+
+          - Nama alat, gratis
+
+          ## Langkah-langkahnya
+
+          1. Langkah pertama
+
+          ## Hasilnya
+
+          ## Yang gagal atau bikin bingung
+
+          ## Pelajaran untuk kamu
+
+  - name: produk
+    label: Produk
+    type: collection
+    path: _produk
+    filename: "{primary}.md"
+    fields:
+      - name: title
+        label: Nama produk
+        type: string
+        required: true
+      - name: deskripsi
+        label: Deskripsi singkat (1 kalimat)
+        type: text
+      - name: harga
+        label: Harga (tulis "Gratis" atau misalnya Rp15.000)
+        type: string
+      - name: link
+        label: Link bayar dari layanan jualan, misalnya Mayar (kosongkan = tampil "Segera hadir")
+        type: string
+      - name: tombol
+        label: Tulisan tombol
+        type: string
+        default: Beli
+      - name: gambar
+        label: Gambar sampul (di bawah 200 KB)
+        type: image
+      - name: urutan
+        label: Urutan tampil (1 paling atas)
+        type: number
+
+  - name: pengaturan
+    label: Pengaturan website
+    type: file
+    path: _data/pengaturan.yml
+    fields:
+      - name: telegram_url
+        label: Link grup Telegram
+        type: string
+      - name: foto
+        label: Foto profil (boleh tanpa wajah, di bawah 200 KB)
+        type: image
+      - name: sedang_belajar
+        label: Sedang aku pelajari
+        type: string
+      - name: sosial
+        label: Media sosial
+        type: object
+        list: true
+        fields:
+          - name: nama
+            label: Nama
+            type: string
+          - name: ikon
+            label: Ikon
+            type: select
+            options:
+              values: [tiktok, youtube, instagram]
+          - name: url
+            label: Link (kosongkan kalau belum ada)
+            type: string
+      - name: goatcounter
+        label: Kode GoatCounter (penghitung pengunjung)
+        type: string

@@ -1,0 +1,37 @@
+# Pengaturan utama website. Ubah di sini, berlaku di semua halaman.
+title: "Catatan Belajar AI"
+description: "Catatan orang biasa belajar AI dari HP. Yang berhasil dan yang gagal, apa adanya."
+lang: id
+author: Agus
+# Kalimat pendek di judul Beranda saat link dibagikan atau muncul di Google.
+tagline: "Belajar AI dari HP"
+
+# Alamat website. Sementara di GitHub Pages (repo Belajar-ai). Setelah domain .my.id tersambung: url jadi https://namadomain.my.id dan baseurl jadi "".
+url: "https://agustriyadi.github.io"
+baseurl: "/Belajar-ai"
+
+# Link Telegram, foto, media sosial, dan GoatCounter ada di _data/pengaturan.yml
+# supaya bisa diubah dari HP lewat Pages CMS.
+
+# true = tampilkan strip "Pratinjau" di atas. Ganti false saat website tayang.
+pratinjau: true
+
+permalink: /catatan/:title/
+
+# Produk digital: satu file per produk di folder _produk (bisa ditambah lewat Pages CMS).
+collections:
+  produk:
+    output: false
+timezone: Asia/Jakarta
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - .pages.yml
+  - pratinjau.py
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

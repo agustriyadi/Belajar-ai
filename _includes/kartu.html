@@ -1,0 +1,11 @@
+{% assign c = include.catatan %}
+<a class="kartu" href="{{ c.url | relative_url }}">
+  {% if c.gambar %}<img class="kartu-gambar" src="{{ c.gambar | relative_url }}" alt="{{ c.alt_gambar | default: c.title }}" loading="lazy">
+  {% else %}<div class="kartu-gambar kosong">Screenshot dari HP</div>{% endif %}
+  <div class="kartu-isi">
+    <span class="label">{{ c.label }}</span>
+    <h3>{{ c.title }}</h3>
+    {% assign kata = c.content | strip_html | number_of_words %}
+    <span class="kecil">{% include tanggal.html tgl=c.date %} · {{ kata | divided_by: 180 | plus: 1 }} menit baca</span>
+  </div>
+</a>
