@@ -1,25 +1,9 @@
-# Pengaturan yang sering diubah. Bisa diedit dari HP lewat Pages CMS (menu "Pengaturan website").
-
-# Link undangan grup Telegram. Ganti "#" dengan link grupmu.
 telegram_url: "#"
-
-# Foto profil (boleh tanpa wajah), di bawah 200 KB. Contoh: /assets/gambar/foto-agus.jpg
-foto: ""
-
-# Kalimat "Sedang aku pelajari" di Beranda.
-sedang_belajar: "Bikin video pendek pakai AI, dari HP"
-
-# Akun media sosial. Yang link-nya kosong tidak ditampilkan.
+sedang_belajar: Belajar bikin Website pakai AI
 sosial:
   - nama: TikTok
     ikon: tiktok
-    url: ""
   - nama: YouTube
     ikon: youtube
-    url: ""
   - nama: Instagram
     ikon: instagram
-    url: ""
-
-# Kode situs GoatCounter (contoh: catatanbelajarai). Kosongkan kalau belum punya.
-goatcounter: ""
