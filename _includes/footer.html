@@ -16,7 +16,7 @@
     </nav>
     <div class="bawah-garis">
       <span>© {{ site.time | date: "%Y" }} {{ site.author }} · Dibuat dari HP</span>
-      {% if site.data.pengaturan.goatcounter.size > 0 %}<span>Dikunjungi <span id="jumlah-kunjungan">...</span> kali</span>{% elsif site.pratinjau %}<span>Dikunjungi 0 kali (contoh)</span>{% endif %}
+      {% assign gc = site.data.pengaturan.goatcounter | strip %}{% if gc.size > 0 %}<span>Dikunjungi <span id="jumlah-kunjungan">...</span> kali</span>{% elsif site.pratinjau %}<span>Dikunjungi 0 kali (contoh)</span>{% endif %}
     </div>
   </div>
 </footer>

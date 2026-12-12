@@ -16,10 +16,10 @@
 {{ content }}
 </main>
 {% include footer.html %}
-{% if site.data.pengaturan.goatcounter.size > 0 %}
-<script data-goatcounter="https://{{ site.data.pengaturan.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{% assign gc = site.data.pengaturan.goatcounter | strip %}{% if gc.size > 0 %}
+<script data-goatcounter="https://{{ gc }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
-fetch('https://{{ site.data.pengaturan.goatcounter }}.goatcounter.com/counter/TOTAL.json').then(r => r.json()).then(d => { document.getElementById('jumlah-kunjungan').textContent = d.count; }).catch(() => {});
+fetch('https://{{ gc }}.goatcounter.com/counter/TOTAL.json').then(r => r.json()).then(d => { document.getElementById('jumlah-kunjungan').textContent = d.count; }).catch(() => {});
 </script>
 {% endif %}
 </body>
