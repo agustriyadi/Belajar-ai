@@ -9,27 +9,26 @@ layout: default
     <h1>{{ page.title }}</h1>
     <p class="kecil">{{ site.author }} · {% include tanggal.html tgl=page.date %} · {{ kata | divided_by: 180 | plus: 1 }} menit baca</p>
   </header>
-  {% if page.gambar %}<img class="gambar-utama" src="{{ page.gambar | relative_url }}" alt="{{ page.alt_gambar | default: page.title }}">
-  {% else %}<div class="gambar-utama kosong">Screenshot utama dari HP</div>{% endif %}
+  {% if page.gambar %}<img class="gambar-utama" src="{{ page.gambar | relative_url }}" alt="{{ page.alt_gambar | default: page.title }}">{% endif %}
 
   <div class="isi-tulisan">
 {{ content }}
   </div>
 
   <aside class="panel-ajak">
-    <h2>Masih bingung?</h2>
-    <p>Tanya langsung di grup Telegram, nanti aku atau anggota lain bantu jawab.</p>
+    <h2>Mau ngobrol soal ini?</h2>
+    <p>Cerita atau tanya di grup Telegram.</p>
     {% include tombol-telegram.html %}
   </aside>
 
   <section class="catatan-lain">
-    <h2>Catatan lain</h2>
+    {% if site.posts.size > 1 %}<h2>Catatan lain</h2>
     <div class="daftar-baris">
     {% assign n = 0 %}
     {% for c in site.posts %}{% if c.url != page.url and n < 2 %}{% assign n = n | plus: 1 %}
       {% include baris-catatan.html catatan=c %}
     {% endif %}{% endfor %}
-    </div>
+    </div>{% endif %}
     <p class="kenal">Mau kenal penulisnya? <a href="{{ '/tentang/' | relative_url }}">Baca Tentang Aku</a></p>
   </section>
 </article>

@@ -423,3 +423,9 @@ p{margin:0}
 .saring-judul{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--abu);margin-bottom:-14px}
 .baris-ringkas{color:var(--teks);font-size:15px;line-height:1.45;margin-top:-4px}
 .langkah p,.tanya details p,.baris-link small,.strip-teks small{text-wrap:pretty}
+/* Versi polos (13 Des 2026): foto bulat biasa, tanpa hiasan bola/gelombang. */
+.kaca{border-radius:50%;background:var(--krem-terang);padding:6px;box-shadow:var(--bayangan)}
+.kaca.kaca-besar{background:rgba(251,248,243,.18);box-shadow:none}
+.pk-kosong{font-size:17px;line-height:1.6;color:var(--teks);margin:0}
+.bawah::after,.panel-ajak::after{display:none}
+.sedang{margin-bottom:28px}

@@ -1,7 +1,6 @@
 {% assign c = include.catatan %}
 <a class="kartu" href="{{ c.url | relative_url }}">
-  {% if c.gambar %}<img class="kartu-gambar" src="{{ c.gambar | relative_url }}" alt="{{ c.alt_gambar | default: c.title }}" loading="lazy">
-  {% else %}<div class="kartu-gambar kosong" aria-hidden="true">{% include ikon.html n="kilau" %}</div>{% endif %}
+  {% if c.gambar %}<img class="kartu-gambar" src="{{ c.gambar | relative_url }}" alt="{{ c.alt_gambar | default: c.title }}" loading="lazy">{% endif %}
   <div class="kartu-isi">
     <span class="label">{{ c.label }}</span>
     <h3>{{ c.title }}</h3>

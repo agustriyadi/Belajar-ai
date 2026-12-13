@@ -11,8 +11,6 @@ menu: beranda
         {% else %}<div class="foto-kosong">{% include ikon.html n="orang" %}<span>Fotomu di sini,<br>boleh tanpa wajah</span></div>{% endif %}
       </div>
     </div>
-    <span class="bola b1"></span><span class="bola b2"></span><span class="bola b3"></span>
-    <span class="lencana">Belajar AI<br>dari HP {% include ikon.html n="kilau" %}</span>
     {% assign ada_sosial = false %}{% for s in site.data.pengaturan.sosial %}{% if s.url.size > 0 %}{% assign ada_sosial = true %}{% endif %}{% endfor %}
     {% if ada_sosial or site.pratinjau %}
     <nav class="sosial" aria-label="Media sosial">
@@ -23,7 +21,7 @@ menu: beranda
   </div>
   <div class="profil-teks">
     <h1>Agus <span class="titik" aria-hidden="true"></span></h1>
-    <p class="peran">Kreator Simpanai · belajar AI dan bikin konten dari HP</p>
+    <p class="peran">Kreator Simpanai · belajar AI dan bikin konten</p>
     <div class="kenalan">
       <p>Aku kerja harian, sambil belajar pakai AI buat bikin konten.</p>
       <p class="kenalan-tegas">Di sini aku catat yang berhasil dan yang gagal, apa adanya.</p>
@@ -49,7 +47,7 @@ menu: beranda
   {% endif %}
   <nav class="baris-link" aria-label="Jelajahi">
     <a href="{{ '/semua-catatan/' | relative_url }}"><span class="ikon-kotak">{% include ikon.html n="buku" %}</span><span><b>Semua Catatan</b><small>Semua tulisanku, yang terbaru di atas</small></span>{% include ikon.html n="kanan" %}</a>
-    <a href="{{ '/semua-catatan/' | relative_url }}#resep-prompt"><span class="ikon-kotak gelap">{% include ikon.html n="resep" %}</span><span><b>Resep Prompt</b><small>Kalimat perintah ke AI yang sudah aku coba</small></span>{% include ikon.html n="kanan" %}</a>
+    {% assign ada_resep = site.posts | where: "label", "Resep Prompt" | size %}{% if ada_resep > 0 %}<a href="{{ '/semua-catatan/' | relative_url }}#resep-prompt"><span class="ikon-kotak gelap">{% include ikon.html n="resep" %}</span><span><b>Resep Prompt</b><small>Kalimat perintah ke AI yang sudah aku coba</small></span>{% include ikon.html n="kanan" %}</a>{% endif %}
     <a href="{{ '/produk/' | relative_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="tas" %}</span><span><b>Produk</b><small>Panduan dan kumpulan prompt dariku</small></span>{% include ikon.html n="kanan" %}</a>
     <a href="{{ '/tentang/' | relative_url }}"><span class="ikon-kotak">{% include ikon.html n="orang" %}</span><span><b>Tentang Aku</b><small>Siapa aku dan kenapa belajar AI</small></span>{% include ikon.html n="kanan" %}</a>
     {% if site.data.pengaturan.simpanai_url.size > 0 %}<a href="{{ site.data.pengaturan.simpanai_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="kilau" %}</span><span><b>Situs Simpanai</b><small>Website utama Simpanai, rumah kontenku</small></span>{% include ikon.html n="kanan" %}</a>{% endif %}
@@ -61,18 +59,10 @@ menu: beranda
   <div class="sedang">
     <span class="sedang-ikon">{% include ikon.html n="kilau" %}</span>
     <span class="sedang-teks"><small>Sedang aku pelajari</small><b>{{ site.data.pengaturan.sedang_belajar }}</b></span>
-    <span class="gelombang" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
   </div>
 </section>
 {% endif %}
 
-<section class="wadah">
-  <div class="strip-telegram">
-    <span class="ikon-kotak">{% include ikon.html n="telegram" %}</span>
-    <span class="strip-teks"><b>Gabung grup Telegram</b><small>Gratis, tempat tanya-jawab sesama pemula.</small></span>
-    <a class="tombol oranye" href="{{ site.data.pengaturan.telegram_url }}">Gabung{% include ikon.html n="panah" %}</a>
-  </div>
-</section>
 
 <section class="wadah bagian">
   <div class="judul-baris"><h2>Catatan terbaru</h2><a href="{{ '/semua-catatan/' | relative_url }}">Lihat semua</a></div>
@@ -81,20 +71,4 @@ menu: beranda
   </div>
 </section>
 
-<section class="wadah bagian">
-  <h2>Cara belajar di sini</h2>
-  <div class="langkah">
-    <div><span class="nomor">1</span><h3>Pilih satu catatan</h3><p>Pilih yang paling cocok dengan konten yang mau kamu bikin.</p></div>
-    <div><span class="nomor">2</span><h3>Coba langkahnya di HP-mu</h3><p>Ikuti pelan-pelan. Gagal itu wajar, namanya juga belajar.</p></div>
-    <div><span class="nomor">3</span><h3>Cerita di grup Telegram</h3><p>Tanya kalau bingung, atau tunjukkan hasilmu.</p></div>
-  </div>
-</section>
 
-<section class="wadah bagian">
-  <div class="tanya">
-    <h2>Pertanyaan yang sering muncul</h2>
-    <details open><summary>Aku nggak punya laptop, bisa ikut?</summary><p>Bisa. Hampir semua catatan di sini aku kerjakan dari HP.</p></details>
-    <details><summary>Alat AI-nya harus bayar?</summary><p>Nggak harus. Aku utamakan alat yang gratis. Kalau ada yang berbayar, selalu aku tulis jelas.</p></details>
-    <details><summary>Boleh tanya kalau bingung?</summary><p>Boleh banget. Gabung grup Telegram, lalu tanya di sana.</p></details>
-  </div>
-</section>

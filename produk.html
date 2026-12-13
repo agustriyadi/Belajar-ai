@@ -6,14 +6,18 @@ permalink: /produk/
 menu: produk
 ---
 <link rel="stylesheet" href="{{ '/assets/css/produk.css' | relative_url }}">
-{% assign daftar = site.produk | sort: "urutan" %}
+{% assign daftar = site.produk | where_exp: "p", "p.contoh != true" | sort: "urutan" %}
 <div class="wadah halaman produk-v2">
   <header class="halaman-kepala">
     <h1>Produk</h1>
     <p>Panduan dan kumpulan prompt (kalimat perintah untuk AI) dari catatan belajarku.</p>
-    <p class="kecil">Buka isinya dulu, baru putuskan mau ambil atau nggak.</p>
+    {% if daftar.size > 0 %}<p class="kecil">Buka isinya dulu, baru putuskan mau ambil atau nggak.</p>{% endif %}
   </header>
 
+  {% if daftar.size == 0 %}
+  <p class="pk-kosong">Produk pertama lagi aku siapkan. Kabarnya aku umumkan di grup Telegram.</p>
+  <div>{% include tombol-telegram.html %}</div>
+  {% else %}
   <div class="pk-daftar">
   {% for p in daftar %}
     <article class="pk-kartu">
@@ -46,4 +50,5 @@ menu: produk
     <p>Tanya dulu di grup Telegram. Mulai dari yang gratis juga nggak apa-apa.</p>
     {% include tombol-telegram.html %}
   </aside>
+  {% endif %}
 </div>

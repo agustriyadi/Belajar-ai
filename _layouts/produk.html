@@ -3,10 +3,18 @@ layout: default
 ---
 <link rel="stylesheet" href="{{ '/assets/css/produk.css' | relative_url }}">
 {% assign p = page %}{% assign ada_link = p.link | strip | size %}
+{% if p.contoh %}
+<article class="wadah halaman produk-v2">
+  <a class="kembali" href="{{ '/produk/' | relative_url }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Semua produk</a>
+  <header class="halaman-kepala">
+    <h1>{{ p.title }}</h1>
+    <p>Produk ini lagi aku siapkan. Kabarnya aku umumkan di grup Telegram.</p>
+  </header>
+  <div>{% include tombol-telegram.html %}</div>
+</article>
+{% else %}
 <article class="wadah halaman produk-v2 pk-detail">
   <a class="kembali" href="{{ '/produk/' | relative_url }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Semua produk</a>
-
-  {% if p.contoh %}<p class="pk-catatan-contoh">Isi halaman ini masih contoh. Ganti lewat Pages CMS, menu Produk.</p>{% endif %}
 
   <header class="pk-kepala">
     <div class="pk-sampul besar">
@@ -73,3 +81,4 @@ layout: default
     {% else %}<span class="pk-segera">Segera hadir</span>{% endif %}
   </div>
 </article>
+{% endif %}

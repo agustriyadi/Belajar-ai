@@ -35,22 +35,6 @@ content:
       - name: body
         label: Isi catatan
         type: rich-text
-        default: |
-          ## Apa yang aku coba
-
-          ## Alat yang dipakai
-
-          - Nama alat, gratis
-
-          ## Langkah-langkahnya
-
-          1. Langkah pertama
-
-          ## Hasilnya
-
-          ## Yang gagal atau bikin bingung
-
-          ## Pelajaran untuk kamu
 
   - name: produk
     label: Produk
