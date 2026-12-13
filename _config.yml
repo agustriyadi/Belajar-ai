@@ -14,7 +14,7 @@ baseurl: ""
 # supaya bisa diubah dari HP lewat Pages CMS.
 
 # true = tampilkan strip "Pratinjau" di atas. Ganti false saat website tayang.
-pratinjau: true
+pratinjau: false
 
 permalink: /catatan/:title/
 
