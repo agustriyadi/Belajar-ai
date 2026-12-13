@@ -54,8 +54,9 @@ menu: beranda
 
 {% comment %} Produk di Beranda: maksimal 3. Yang diisi "Urutan di Beranda" tampil duluan (1 paling depan), sisanya ikut "Urutan tampil". Produk "Masih contoh?" tidak ikut tampil. {% endcomment %}
 {% assign produk_asli = site.produk | where_exp: "p", "p.contoh != true" %}
-{% assign pb_pilihan = produk_asli | where_exp: "p", "p.urutan_beranda != nil and p.urutan_beranda != ''" | sort: "urutan_beranda" %}
-{% assign pb_lain = produk_asli | where_exp: "p", "p.urutan_beranda == nil or p.urutan_beranda == ''" | sort: "urutan" %}
+{% assign pb_pilihan = "" | split: "" %}{% assign pb_lain = "" | split: "" %}
+{% for p in produk_asli %}{% assign ub = p.urutan_beranda | append: "" %}{% if ub == "" %}{% assign pb_lain = pb_lain | push: p %}{% else %}{% assign pb_pilihan = pb_pilihan | push: p %}{% endif %}{% endfor %}
+{% assign pb_pilihan = pb_pilihan | sort: "urutan_beranda" %}{% assign pb_lain = pb_lain | sort: "urutan" %}
 {% assign produk_beranda = pb_pilihan | concat: pb_lain %}
 {% if produk_beranda.size > 0 %}
 <section class="wadah bagian produk-beranda">
