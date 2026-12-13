@@ -23,8 +23,11 @@ menu: beranda
   </div>
   <div class="profil-teks">
     <h1>Agus <span class="titik" aria-hidden="true"></span></h1>
-    <p class="peran">Simpanai · AI · Konten dari HP</p>
-    <p class="kenalan">Kerja harian, sambil belajar pakai AI buat bikin konten. Di sini aku catat yang berhasil dan yang gagal, apa adanya.</p>
+    <p class="peran">Kreator Simpanai · belajar AI dan bikin konten dari HP</p>
+    <div class="kenalan">
+      <p>Aku kerja harian, sambil belajar pakai AI buat bikin konten.</p>
+      <p class="kenalan-tegas">Di sini aku catat yang berhasil dan yang gagal, apa adanya.</p>
+    </div>
     <div class="tombol-dua">
       {% include tombol-telegram.html %}
       <a class="tombol kedua" href="{{ '/tentang/' | relative_url }}">{% include ikon.html n="orang" %}Tentang Aku</a>
@@ -36,7 +39,7 @@ menu: beranda
   {% if unggulan %}
   <a class="unggulan" href="{{ unggulan.url | relative_url }}">
     {% if unggulan.gambar %}<img src="{{ unggulan.gambar | relative_url }}" alt="" loading="lazy">{% endif %}
-    <span class="pil">{% include ikon.html n="kilau" %}Catatan terbaru</span>
+    <span class="pil">{% include ikon.html n="kilau" %}Baru ditulis</span>
     <span class="unggulan-bawah">
       <span class="unggulan-judul">{{ unggulan.title }}</span>
       <span class="unggulan-ringkas">{{ unggulan.description }}</span>
@@ -45,11 +48,11 @@ menu: beranda
   </a>
   {% endif %}
   <nav class="baris-link" aria-label="Jelajahi">
-    <a href="{{ '/semua-catatan/' | relative_url }}"><span class="ikon-kotak">{% include ikon.html n="buku" %}</span><span><b>Semua Catatan</b><small>Semua tulisan belajarku</small></span>{% include ikon.html n="kanan" %}</a>
-    <a href="{{ '/semua-catatan/' | relative_url }}#resep-prompt"><span class="ikon-kotak gelap">{% include ikon.html n="resep" %}</span><span><b>Resep Prompt</b><small>Perintah AI yang sudah aku coba</small></span>{% include ikon.html n="kanan" %}</a>
-    <a href="{{ '/produk/' | relative_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="tas" %}</span><span><b>Produk</b><small>Panduan dan paket prompt dariku</small></span>{% include ikon.html n="kanan" %}</a>
-    <a href="{{ '/tentang/' | relative_url }}"><span class="ikon-kotak">{% include ikon.html n="orang" %}</span><span><b>Tentang Aku</b><small>Cerita singkatku</small></span>{% include ikon.html n="kanan" %}</a>
-    {% if site.data.pengaturan.simpanai_url.size > 0 %}<a href="{{ site.data.pengaturan.simpanai_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="kilau" %}</span><span><b>Situs Simpanai</b><small>Rumah utama kontenku</small></span>{% include ikon.html n="kanan" %}</a>{% endif %}
+    <a href="{{ '/semua-catatan/' | relative_url }}"><span class="ikon-kotak">{% include ikon.html n="buku" %}</span><span><b>Semua Catatan</b><small>Semua tulisanku, yang terbaru di atas</small></span>{% include ikon.html n="kanan" %}</a>
+    <a href="{{ '/semua-catatan/' | relative_url }}#resep-prompt"><span class="ikon-kotak gelap">{% include ikon.html n="resep" %}</span><span><b>Resep Prompt</b><small>Kalimat perintah ke AI yang sudah aku coba</small></span>{% include ikon.html n="kanan" %}</a>
+    <a href="{{ '/produk/' | relative_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="tas" %}</span><span><b>Produk</b><small>Panduan dan kumpulan prompt dariku</small></span>{% include ikon.html n="kanan" %}</a>
+    <a href="{{ '/tentang/' | relative_url }}"><span class="ikon-kotak">{% include ikon.html n="orang" %}</span><span><b>Tentang Aku</b><small>Siapa aku dan kenapa belajar AI</small></span>{% include ikon.html n="kanan" %}</a>
+    {% if site.data.pengaturan.simpanai_url.size > 0 %}<a href="{{ site.data.pengaturan.simpanai_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="kilau" %}</span><span><b>Situs Simpanai</b><small>Website utama Simpanai, rumah kontenku</small></span>{% include ikon.html n="kanan" %}</a>{% endif %}
   </nav>
 </section>
 
@@ -66,7 +69,7 @@ menu: beranda
 <section class="wadah">
   <div class="strip-telegram">
     <span class="ikon-kotak">{% include ikon.html n="telegram" %}</span>
-    <span class="strip-teks"><b>Gabung grup Telegram</b><small>Tanya kalau bingung, atau pamer hasilmu.</small></span>
+    <span class="strip-teks"><b>Gabung grup Telegram</b><small>Gratis, tempat tanya-jawab sesama pemula.</small></span>
     <a class="tombol oranye" href="{{ site.data.pengaturan.telegram_url }}">Gabung{% include ikon.html n="panah" %}</a>
   </div>
 </section>
@@ -81,9 +84,9 @@ menu: beranda
 <section class="wadah bagian">
   <h2>Cara belajar di sini</h2>
   <div class="langkah">
-    <div><span class="nomor">1</span><h3>Pilih satu catatan</h3><p>Mulai dari yang paling dekat dengan kebutuhanmu.</p></div>
-    <div><span class="nomor">2</span><h3>Coba langkahnya di HP-mu</h3><p>Ikuti pelan-pelan. Kalau gagal, itu bagian dari belajar.</p></div>
-    <div><span class="nomor">3</span><h3>Cerita di grup Telegram</h3><p>Tanya kalau bingung, atau pamer hasilmu.</p></div>
+    <div><span class="nomor">1</span><h3>Pilih satu catatan</h3><p>Pilih yang paling cocok dengan konten yang mau kamu bikin.</p></div>
+    <div><span class="nomor">2</span><h3>Coba langkahnya di HP-mu</h3><p>Ikuti pelan-pelan. Gagal itu wajar, namanya juga belajar.</p></div>
+    <div><span class="nomor">3</span><h3>Cerita di grup Telegram</h3><p>Tanya kalau bingung, atau tunjukkan hasilmu.</p></div>
   </div>
 </section>
 
@@ -91,7 +94,7 @@ menu: beranda
   <div class="tanya">
     <h2>Pertanyaan yang sering muncul</h2>
     <details open><summary>Aku nggak punya laptop, bisa ikut?</summary><p>Bisa. Hampir semua catatan di sini aku kerjakan dari HP.</p></details>
-    <details><summary>Alat AI-nya harus bayar?</summary><p>Aku utamakan yang gratis, dan selalu aku tulis mana yang bayar.</p></details>
+    <details><summary>Alat AI-nya harus bayar?</summary><p>Nggak harus. Aku utamakan alat yang gratis. Kalau ada yang berbayar, selalu aku tulis jelas.</p></details>
     <details><summary>Boleh tanya kalau bingung?</summary><p>Boleh banget. Gabung grup Telegram, lalu tanya di sana.</p></details>
   </div>
 </section>

@@ -10,9 +10,11 @@ menu: semua
 <div class="wadah halaman">
   <header class="halaman-kepala">
     <h1>Semua catatan</h1>
-    <p>{{ site.posts | size }} catatan, yang terbaru di atas.</p>
+    <p>Semua yang sudah aku tulis soal belajar AI dan bikin konten dari HP.</p>
+    <p class="kecil">{{ site.posts | size }} catatan · yang terbaru di atas</p>
   </header>
 
+  <p class="saring-judul" aria-hidden="true">Pilih topik</p>
   <nav class="saring" aria-label="Pilih topik">
     <a href="#semua" id="semua" class="aktif">Semua</a>
     {% for l in label_semua %}<a href="#{{ l | slugify }}" id="{{ l | slugify }}">{{ l }}</a>{% endfor %}
@@ -25,7 +27,7 @@ menu: semua
   <section class="kelompok-bulan">
     <h2>{{ nama_bulan[b] }} {{ contoh.date | date: "%Y" }}</h2>
     <div class="daftar-baris">
-      {% for c in g.items %}{% include baris-catatan.html catatan=c %}{% endfor %}
+      {% for c in g.items %}{% include baris-catatan.html catatan=c ringkas=true %}{% endfor %}
     </div>
   </section>
   {% endfor %}

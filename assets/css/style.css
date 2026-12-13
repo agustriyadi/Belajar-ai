@@ -412,3 +412,14 @@ p{margin:0}
   .isi-tulisan .cerita-kartu .cerita-tanya{font-size:26px}
   .kenal-kartu .peran{font-size:17px}
 }
+
+/* Beranda, Semua catatan, Produk: teks lebih rapi (13 Des 2026) */
+.kenalan{display:flex;flex-direction:column;gap:6px;text-wrap:pretty}
+.kenalan .kenalan-tegas{padding-left:12px;border-left:3px solid var(--oranye);color:var(--tinta);font-weight:500}
+.profil .peran{text-wrap:balance}
+.kartu-gambar.kosong svg{width:34px;height:34px;color:var(--oranye);opacity:.8}
+.halaman-kepala p{max-width:60ch;text-wrap:pretty}
+.halaman-kepala p.kecil{color:var(--abu)}
+.saring-judul{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--abu);margin-bottom:-14px}
+.baris-ringkas{color:var(--teks);font-size:15px;line-height:1.45;margin-top:-4px}
+.langkah p,.tanya details p,.baris-link small,.strip-teks small{text-wrap:pretty}
