@@ -520,3 +520,19 @@ picture.foto img{width:100%;height:100%;object-fit:cover}
   .profil .kaca{width:280px;height:280px;margin-left:-140px;top:16px}
   .kenalan{max-width:560px}
 }
+
+/* Tahap 6: gambar di catatan, tombol bagikan */
+.gambar-catatan{margin:0;display:flex;flex-direction:column;gap:8px}
+.gambar-catatan img,.isi-tulisan img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:var(--bayangan);background:var(--hijau-muda)}
+.gambar-catatan figcaption,.isi-tulisan figcaption{font-size:14px;line-height:1.5;color:var(--abu);text-align:center}
+.isi-tulisan figure{margin:4px 0;display:flex;flex-direction:column;gap:8px}
+.bagikan{margin-top:28px;padding-top:20px;border-top:1px solid var(--garis);display:flex;flex-direction:column;gap:10px}
+.bagikan p{font-weight:500;color:var(--tinta)}
+.bagikan-tombol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.bagikan-tombol a,.bagikan-tombol button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 10px;border-radius:999px;border:1px solid var(--garis);background:var(--krem-terang);color:var(--hijau);font:inherit;font-size:14px;font-weight:500;text-decoration:none;cursor:pointer;white-space:nowrap}
+.bagikan-tombol svg{width:18px;height:18px;flex:none}
+.bagikan-tombol a:hover,.bagikan-tombol button:hover,.bagikan-tombol a:focus-visible,.bagikan-tombol button:focus-visible{background:var(--oranye);border-color:var(--oranye);color:#fff}
+@media (min-width:760px){.bagikan-tombol{display:flex;flex-wrap:wrap}.bagikan-tombol a,.bagikan-tombol button{padding:0 18px}}
+.bagikan + .panel-ajak{margin-top:20px}
+/* Karyaku satu kartu: selebar kolom */
+@media (min-width:760px){.daftar-karya.satu{max-width:none}}

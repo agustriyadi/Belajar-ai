@@ -32,6 +32,9 @@ content:
       - name: alt_gambar
         label: Isi screenshot dalam kata-kata (untuk pembaca layar)
         type: string
+      - name: keterangan_gambar
+        label: Keterangan kecil di bawah screenshot (boleh kosong)
+        type: string
       - name: body
         label: Isi catatan
         type: rich-text

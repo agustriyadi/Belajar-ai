@@ -9,11 +9,16 @@ layout: default
     <h1>{{ page.title }}</h1>
     <p class="kecil">{{ site.author }} · {% include tanggal.html tgl=page.date %} · {{ kata | divided_by: 180 | plus: 1 }} menit baca</p>
   </header>
-  {% if page.gambar %}<img class="gambar-utama" src="{{ page.gambar | relative_url }}" alt="{{ page.alt_gambar | default: page.title }}">{% endif %}
+  {% if page.gambar %}<figure class="gambar-catatan">
+    <img src="{{ page.gambar | relative_url }}" alt="{{ page.alt_gambar | default: page.title }}" loading="lazy">
+    {% if page.keterangan_gambar %}<figcaption>{{ page.keterangan_gambar }}</figcaption>{% endif %}
+  </figure>{% endif %}
 
   <div class="isi-tulisan">
 {{ content }}
   </div>
+
+  {% include bagikan.html %}
 
   <aside class="panel-ajak">
     <h2>Mau ngobrol soal ini?</h2>
@@ -25,8 +30,8 @@ layout: default
     {% if site.posts.size > 1 %}<h2>Catatan lain</h2>
     <div class="daftar-baris">
     {% assign n = 0 %}
-    {% for c in site.posts %}{% if c.url != page.url and n < 2 %}{% assign n = n | plus: 1 %}
-      {% include baris-catatan.html catatan=c %}
+    {% for c in site.posts %}{% if c.url != page.url and n < 3 %}{% assign n = n | plus: 1 %}
+      {% include baris-catatan.html catatan=c ringkas=true %}
     {% endif %}{% endfor %}
     </div>{% endif %}
     <p class="kenal">Mau kenal penulisnya? <a href="{{ '/tentang/' | relative_url }}">Baca Tentang Aku</a></p>
