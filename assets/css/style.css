@@ -1,16 +1,16 @@
 /* Gaya website Catatan Belajar AI. Versi 2 (Tahap 6): gaya halaman bio.
-   Krem, hijau tua, oranye. Judul DM Serif Display, isi DM Sans. */
+   Krem, hijau tua, oranye. Judul dan isi Plus Jakarta Sans, sama dengan simpanai.my.id. */
 :root{
   --krem:#F4EFE7; --krem-terang:#FBF8F3; --garis:#E6DED2;
   --hijau:#12382B; --hijau-2:#1E5A43; --hijau-muda:#DCE8E1;
   --oranye:#F0633A; --oranye-tombol:#C9501F; --oranye-gelap:#A8411A; --oranye-muda:#FCE3D9;
   --tinta:#1B1F1C; --teks:#45463F; --abu:#6E6A63;
   --bayangan:0 10px 30px rgba(18,56,43,.10),0 2px 6px rgba(18,56,43,.06);
-  --serif:'DM Serif Display',Georgia,serif;
+  --serif:'Plus Jakarta Sans',system-ui,sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--krem);color:var(--tinta);font:16px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--krem);color:var(--tinta);font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 svg{width:20px;height:20px;flex:none}
 a{color:var(--hijau-2)} a:hover{color:var(--hijau)}
@@ -72,7 +72,7 @@ p{margin:0}
 .sosial a:hover{background:var(--hijau-2);color:#fff}
 .sosial a.aktif{background:var(--oranye)}
 .sosial svg{width:19px;height:19px}
-.profil h1{font-family:var(--serif);font-weight:400;font-size:52px;line-height:1.05;letter-spacing:-.01em;display:flex;align-items:center;gap:12px}
+.profil h1{font-family:var(--serif);font-weight:700;font-size:52px;line-height:1.05;letter-spacing:-.01em;display:flex;align-items:center;gap:12px}
 .titik{width:18px;height:18px;border-radius:999px;background:var(--oranye);box-shadow:0 0 0 4px var(--oranye-muda)}
 .peran{color:var(--abu);margin-top:6px}
 .kenalan{color:var(--teks);margin-top:10px;max-width:520px}
@@ -87,7 +87,7 @@ p{margin:0}
 .pil{position:relative;align-self:flex-start;display:flex;align-items:center;gap:6px;background:var(--krem-terang);color:var(--tinta);font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px}
 .pil svg{width:12px;height:12px;color:var(--oranye)}
 .unggulan-bawah{position:relative;display:flex;flex-direction:column;gap:6px;padding-right:64px}
-.unggulan-judul{font-family:var(--serif);font-size:28px;line-height:1.1}
+.unggulan-judul{font-family:var(--serif);font-weight:700;font-size:28px;line-height:1.1}
 .unggulan-ringkas{font-size:14px;opacity:.85}
 .bulat{position:absolute;right:16px;bottom:16px;width:52px;height:52px;border-radius:999px;background:var(--oranye);color:#fff;display:flex;align-items:center;justify-content:center}
 .baris-link{display:flex;flex-direction:column;gap:12px}
@@ -104,7 +104,7 @@ p{margin:0}
 .sedang-ikon{width:44px;height:44px;border-radius:12px;background:var(--hijau-2);display:flex;align-items:center;justify-content:center;color:var(--oranye);flex:none}
 .sedang-teks{flex:1;display:flex;flex-direction:column}
 .sedang-teks small{font-size:13px;opacity:.75}
-.sedang-teks b{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.2}
+.sedang-teks b{font-family:var(--serif);font-weight:700;font-size:20px;line-height:1.2}
 .gelombang{display:none;align-items:center;gap:3px;height:28px}
 .gelombang i{width:3px;border-radius:2px;background:var(--oranye);height:40%}
 .gelombang i:nth-child(2n){height:80%}.gelombang i:nth-child(3n){height:55%;background:#E6DED2}
@@ -117,7 +117,7 @@ p{margin:0}
 
 /* Bagian umum */
 .bagian{padding-bottom:48px}
-.bagian h2{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.15}
+.bagian h2{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.15}
 .judul-baris{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:16px}
 .judul-baris a{font-weight:500;text-decoration:none;padding:10px 0}
 
@@ -136,7 +136,7 @@ p{margin:0}
 /* Langkah */
 .langkah{display:grid;gap:12px;margin-top:16px}
 .langkah div{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;row-gap:2px;background:var(--krem-terang);border-radius:18px;padding:16px;box-shadow:var(--bayangan)}
-.langkah .nomor{grid-row:span 2;width:40px;height:40px;border-radius:999px;background:var(--hijau);color:var(--krem-terang);font-family:var(--serif);font-size:20px;display:flex;align-items:center;justify-content:center}
+.langkah .nomor{grid-row:span 2;width:40px;height:40px;border-radius:999px;background:var(--hijau);color:var(--krem-terang);font-family:var(--serif);font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
 .langkah h3{font-size:17px;font-weight:500;line-height:1.3}
 .langkah p{color:var(--teks);font-size:15px}
 
@@ -171,11 +171,11 @@ p{margin:0}
 .kembali{align-self:flex-start;display:flex;align-items:center;gap:6px;font-size:15px;font-weight:500;text-decoration:none;padding:10px 0}
 .kembali svg{width:18px;height:18px}
 .tulisan-kepala{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
-.tulisan-kepala h1,.halaman-kepala h1,.tentang-kepala h1{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.1;letter-spacing:-.01em}
+.tulisan-kepala h1,.halaman-kepala h1,.tentang-kepala h1{font-family:var(--serif);font-weight:700;font-size:36px;line-height:1.1;letter-spacing:-.01em}
 .gambar-utama{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:22px;background:var(--hijau-muda);box-shadow:var(--bayangan)}
 .gambar-utama.kosong{display:flex;align-items:center;justify-content:center;color:var(--hijau-2);font-size:14px}
 .isi-tulisan{display:flex;flex-direction:column;gap:14px;color:var(--teks)}
-.isi-tulisan h2{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.2;color:var(--tinta);margin-top:14px}
+.isi-tulisan h2{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.2;color:var(--tinta);margin-top:14px}
 .isi-tulisan h3{font-size:18px;font-weight:500;margin-top:6px}
 .isi-tulisan p,.isi-tulisan li{line-height:1.7}
 .isi-tulisan img{border-radius:18px;box-shadow:var(--bayangan)}
@@ -190,13 +190,13 @@ p{margin:0}
 /* Daftar bernomor (langkah) pakai bulatan hijau */
 .isi-tulisan ol{margin:0;padding:0;list-style:none;counter-reset:langkah;display:flex;flex-direction:column;gap:12px}
 .isi-tulisan ol li{counter-increment:langkah;display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:start}
-.isi-tulisan ol li::before{content:counter(langkah);width:32px;height:32px;border-radius:999px;background:var(--hijau);color:var(--krem-terang);font-family:var(--serif);font-size:17px;display:flex;align-items:center;justify-content:center}
+.isi-tulisan ol li::before{content:counter(langkah);width:32px;height:32px;border-radius:999px;background:var(--hijau);color:var(--krem-terang);font-family:var(--serif);font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center}
 .panel-ajak{margin-top:32px;background:var(--krem-terang);border-radius:22px;padding:22px 18px;box-shadow:var(--bayangan);display:flex;flex-direction:column;gap:8px;position:relative;overflow:hidden}
 .panel-ajak::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:999px;background:radial-gradient(circle at 30% 30%,#fff8,transparent 45%),var(--oranye);opacity:.18}
-.panel-ajak h2{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.2}
+.panel-ajak h2{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.2}
 .panel-ajak p{color:var(--teks);margin-bottom:8px}
 .catatan-lain{margin-top:32px;display:flex;flex-direction:column;gap:14px}
-.catatan-lain h2{font-family:var(--serif);font-weight:400;font-size:26px}
+.catatan-lain h2{font-family:var(--serif);font-weight:700;font-size:26px}
 .kenal{color:var(--teks);margin-top:4px}
 .kenal a{font-weight:500}
 
@@ -241,10 +241,10 @@ p{margin:0}
 .produk-gambar.kosong{display:flex;align-items:center;justify-content:center;color:var(--krem-terang)}
 .produk-gambar.kosong svg{width:40px;height:40px;opacity:.8}
 .produk-isi{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
-.produk-isi h2{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.15}
+.produk-isi h2{font-family:var(--serif);font-weight:700;font-size:24px;line-height:1.15}
 .produk-isi p{color:var(--teks)}
 .produk-bawah{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.harga{font-family:var(--serif);font-size:24px;color:var(--oranye-gelap)}
+.harga{font-family:var(--serif);font-weight:700;font-size:24px;color:var(--oranye-gelap)}
 .harga.gratis{color:var(--hijau-2)}
 .produk-bawah .tombol{min-height:46px;padding:0 18px;border-radius:999px}
 .tombol.segera{background:var(--krem);color:var(--abu);box-shadow:0 0 0 1px var(--garis)}
@@ -303,7 +303,7 @@ p{margin:0}
 .kenal-teks{display:flex;flex-direction:column;align-items:center;gap:6px}
 .status{display:inline-flex;align-items:center;gap:8px;background:rgba(251,248,243,.1);border:1px solid rgba(251,248,243,.2);border-radius:999px;padding:5px 12px;font-size:13px;line-height:1.3;color:var(--krem-terang)}
 .nyala{width:8px;height:8px;border-radius:999px;background:#5BD08A;box-shadow:0 0 0 3px rgba(91,208,138,.25);flex:none}
-.kenal-kartu h1{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.1;color:var(--krem-terang);display:flex;align-items:center;gap:10px;margin-top:4px}
+.kenal-kartu h1{font-family:var(--serif);font-weight:700;font-size:34px;line-height:1.1;color:var(--krem-terang);display:flex;align-items:center;gap:10px;margin-top:4px}
 .kenal-kartu .titik{width:11px;height:11px;flex:none;box-shadow:0 0 0 4px rgba(240,99,58,.3)}
 .kenal-kartu .peran{color:rgba(251,248,243,.82);font-size:15px;max-width:440px;margin:0}
 .kenal-tombol{margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}
@@ -312,10 +312,10 @@ p{margin:0}
 .bulat-sosial svg{width:19px;height:19px}
 .angka-baris{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .angka-baris div{background:var(--krem-terang);border-radius:16px;padding:12px 8px;box-shadow:var(--bayangan);display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
-.angka-baris b{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1;color:var(--oranye-gelap)}
+.angka-baris b{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1;color:var(--oranye-gelap)}
 .angka-baris span{font-size:12px;line-height:1.35;color:var(--abu)}
 .nomor-bagian{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--abu);margin-bottom:10px}
-.nomor-bagian span{font-family:var(--serif);font-weight:400;font-size:15px;letter-spacing:0;color:#fff;background:var(--oranye-tombol);border-radius:999px;min-width:34px;height:26px;display:inline-flex;align-items:center;justify-content:center}
+.nomor-bagian span{font-family:var(--serif);font-weight:700;font-size:15px;letter-spacing:0;color:#fff;background:var(--oranye-tombol);border-radius:999px;min-width:34px;height:26px;display:inline-flex;align-items:center;justify-content:center}
 .nomor-bagian::after{content:"";flex:1;height:1px;background:var(--garis)}
 .isi-tulisan .nomor-bagian{margin-bottom:-4px}
 .jejak{list-style:none;margin:0;padding:12px 16px 12px 38px;position:relative;display:flex;flex-direction:column;gap:12px;background:var(--krem-terang);border-radius:18px;box-shadow:var(--bayangan)}
@@ -405,7 +405,7 @@ p{margin:0}
 .kenal-kartu .peran{font-size:16px;line-height:1.5;color:rgba(251,248,243,.92);text-wrap:balance}
 .cerita-kartu{background:var(--krem-terang);border-radius:18px;padding:18px;box-shadow:var(--bayangan);display:flex;flex-direction:column;gap:10px}
 .isi-tulisan .cerita-kartu p{color:var(--teks);font-size:16px;line-height:1.6;text-wrap:pretty}
-.isi-tulisan .cerita-kartu .cerita-tanya{font-family:var(--serif);font-size:22px;line-height:1.25;color:var(--hijau);padding-left:14px;border-left:3px solid var(--oranye);text-wrap:balance}
+.isi-tulisan .cerita-kartu .cerita-tanya{font-family:var(--serif);font-weight:700;font-size:22px;line-height:1.25;color:var(--hijau);padding-left:14px;border-left:3px solid var(--oranye);text-wrap:balance}
 @media (min-width:760px){
   .cerita-kartu{padding:24px 26px}
   .isi-tulisan .cerita-kartu p{font-size:17px}
@@ -450,3 +450,9 @@ p{margin:0}
   .profil-foto{height:380px}
   .profil .kaca{width:300px;height:300px;margin-left:-180px}
 }
+
+/* Font Simpanai (13 Des 2026): judul tebal, sedikit dirapatkan. */
+h1,h2,h3{letter-spacing:-.02em}
+.profil h1{font-size:34px}
+@media (min-width:760px){.profil h1{font-size:44px}}
+@media (min-width:1024px){.profil h1{font-size:52px}}
