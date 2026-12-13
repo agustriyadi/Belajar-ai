@@ -1,0 +1,75 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/css/produk.css' | relative_url }}">
+{% assign p = page %}{% assign ada_link = p.link | strip | size %}
+<article class="wadah halaman produk-v2 pk-detail">
+  <a class="kembali" href="{{ '/produk/' | relative_url }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Semua produk</a>
+
+  {% if p.contoh %}<p class="pk-catatan-contoh">Isi halaman ini masih contoh. Ganti lewat Pages CMS, menu Produk.</p>{% endif %}
+
+  <header class="pk-kepala">
+    <div class="pk-sampul besar">
+      {% if p.gambar %}<img src="{{ p.gambar | relative_url }}" alt="Sampul {{ p.title }}">
+      {% else %}<span class="pk-sampul-kosong">{% include ikon.html n="tas" %}</span>{% endif %}
+    </div>
+    <div class="pk-kepala-teks">
+      {% if p.format %}<span class="pk-format">{{ p.format }}</span>{% endif %}
+      <h1>{{ p.title }}</h1>
+      <p class="pk-desk">{{ p.deskripsi }}</p>
+      <p class="pk-harga{% if p.harga == 'Gratis' %} gratis{% endif %}">{{ p.harga }}</p>
+      <div class="pk-aksi">
+        {% if ada_link > 0 %}<a class="tombol oranye" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.tombol | default: "Beli" }}{% include ikon.html n="panah" %}</a>
+        {% else %}<span class="pk-segera besar">Segera hadir</span>{% endif %}
+        <a class="tombol kedua" href="{{ site.data.pengaturan.telegram_url }}">{% include ikon.html n="telegram" %}Tanya dulu</a>
+      </div>
+    </div>
+  </header>
+
+  {% if p.cocok_untuk.size > 0 %}
+  <section class="pk-bagian">
+    <h2>Cocok buat kamu kalau</h2>
+    <ul class="pk-centang">{% for i in p.cocok_untuk %}<li>{% include ikon.html n="centang" %}<span>{{ i }}</span></li>{% endfor %}</ul>
+  </section>{% endif %}
+
+  {% if p.isi.size > 0 %}
+  <section class="pk-bagian">
+    <h2>Isinya</h2>
+    <ol class="pk-nomor">{% for i in p.isi %}<li>{{ i }}</li>{% endfor %}</ol>
+  </section>{% endif %}
+
+  {% if p.cuplikan.size > 0 or p.cuplikan_gambar %}
+  <section class="pk-bagian">
+    <h2>Intip sebagian isinya</h2>
+    <div class="pk-cuplikan">
+      {% if p.cuplikan_gambar %}<img src="{{ p.cuplikan_gambar | relative_url }}" alt="Contoh halaman dari {{ p.title }}" loading="lazy">{% endif %}
+      {% if p.cuplikan.size > 0 %}<p>{{ p.cuplikan | newline_to_br }}</p>{% endif %}
+    </div>
+  </section>{% endif %}
+
+  {% assign cerita = content | strip_html | strip %}{% if cerita.size > 0 %}
+  <section class="pk-bagian isi-tulisan">
+    <h2>Kenapa aku bikin ini</h2>
+    {{ content }}
+  </section>{% endif %}
+
+  {% include cara-beli.html %}
+
+  {% if p.tanya.size > 0 %}
+  <section class="pk-bagian tanya">
+    <h2>Sering ditanya</h2>
+    {% for t in p.tanya %}<details><summary>{{ t.q }}</summary><p>{{ t.a }}</p></details>{% endfor %}
+  </section>{% endif %}
+
+  <aside class="panel-ajak">
+    <h2>Masih ragu?</h2>
+    <p>Tanya dulu di grup Telegram sebelum beli. Aku jawab langsung.</p>
+    {% include tombol-telegram.html %}
+  </aside>
+
+  <div class="pk-bilah" aria-label="Harga dan tombol beli">
+    <div><small>{{ p.title }}</small><b class="{% if p.harga == 'Gratis' %}gratis{% endif %}">{{ p.harga }}</b></div>
+    {% if ada_link > 0 %}<a class="tombol oranye" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.tombol | default: "Beli" }}</a>
+    {% else %}<span class="pk-segera">Segera hadir</span>{% endif %}
+  </div>
+</article>

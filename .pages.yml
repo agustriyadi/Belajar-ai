@@ -78,6 +78,40 @@ content:
       - name: gambar
         label: Gambar sampul (di bawah 200 KB)
         type: image
+      - name: format
+        label: Bentuk produk (misal PDF 20 halaman)
+        type: string
+      - name: cocok_untuk
+        label: Cocok untuk siapa (satu poin per baris)
+        type: string
+        list: true
+      - name: isi
+        label: Isi produk (3 poin pertama tampil di kartu)
+        type: string
+        list: true
+      - name: cuplikan
+        label: Contoh isi dalam teks (misal 1 prompt)
+        type: text
+      - name: cuplikan_gambar
+        label: Contoh isi dalam gambar (screenshot 1 halaman, di bawah 200 KB)
+        type: image
+      - name: tanya
+        label: Tanya jawab
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Pertanyaan
+            type: string
+          - name: a
+            label: Jawaban
+            type: text
+      - name: body
+        label: Kenapa aku bikin ini (boleh kosong)
+        type: rich-text
+      - name: contoh
+        label: Masih contoh? (centang = tampil tulisan "Isi halaman ini masih contoh")
+        type: boolean
       - name: urutan
         label: Urutan tampil (1 paling atas)
         type: number

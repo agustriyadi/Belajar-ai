@@ -21,7 +21,8 @@ permalink: /catatan/:title/
 # Produk digital: satu file per produk di folder _produk (bisa ditambah lewat Pages CMS).
 collections:
   produk:
-    output: false
+    output: true
+    permalink: /produk/:name/
 timezone: Asia/Jakarta
 
 plugins:
@@ -35,3 +36,5 @@ exclude:
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
+  - scope: { path: "", type: produk }
+    values: { layout: produk }

@@ -1,0 +1,76 @@
+/* Halaman Produk dan halaman detail produk (dimuat hanya di halaman produk). */
+.produk-v2{max-width:1080px}
+.pk-daftar{display:grid;gap:16px}
+.pk-kartu{background:var(--krem-terang);border-radius:22px;overflow:hidden;box-shadow:var(--bayangan);display:flex;flex-direction:column}
+.pk-sampul{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:radial-gradient(circle at 85% 20%,rgba(240,99,58,.4),transparent 45%),linear-gradient(160deg,var(--hijau-2),var(--hijau))}
+.pk-sampul img{width:100%;height:100%;object-fit:cover;display:block}
+.pk-sampul-kosong{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--krem-terang)}
+.pk-sampul-kosong svg{width:44px;height:44px;opacity:.8}
+.pk-harga-pil{position:absolute;left:12px;bottom:12px;background:var(--krem-terang);color:var(--oranye-gelap);font-family:var(--serif);font-size:20px;line-height:1;padding:8px 14px;border-radius:999px;box-shadow:var(--bayangan)}
+.pk-harga-pil.gratis{background:var(--oranye-tombol);color:#fff}
+.pk-isi{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pk-format{align-self:flex-start;background:var(--hijau-muda);color:var(--hijau);font-size:13px;font-weight:500;line-height:1;padding:6px 10px;border-radius:999px}
+.pk-isi h2{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.15}
+.pk-isi h2 a{color:var(--tinta);text-decoration:none}
+.pk-isi h2 a:hover{color:var(--hijau-2)}
+.pk-isi>p{color:var(--teks);margin:0}
+.pk-centang{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.pk-centang li{display:flex;gap:10px;align-items:flex-start;color:var(--teks);font-size:15px;line-height:1.45}
+.pk-centang svg{width:20px;height:20px;flex:none;padding:3px;border-radius:999px;background:var(--hijau);color:var(--krem-terang);margin-top:1px}
+.pk-aksi{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.pk-aksi .tombol{min-height:46px;padding:0 18px;border-radius:999px}
+.pk-segera{font-size:14px;font-weight:500;color:var(--abu);background:var(--krem);box-shadow:0 0 0 1px var(--garis);border-radius:999px;padding:8px 14px}
+.pk-segera.besar{min-height:46px;display:inline-flex;align-items:center;padding:0 18px}
+
+.pk-cara{background:var(--hijau);color:var(--krem-terang);border-radius:22px;padding:20px 18px}
+.pk-cara h2{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--krem-terang);margin-bottom:12px}
+.pk-cara ol{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:c}
+.pk-cara li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:12px;line-height:1.35}
+.pk-cara li::before{content:counter(c);grid-row:span 2;width:34px;height:34px;border-radius:999px;background:var(--oranye);color:#fff;font-family:var(--serif);font-size:18px;display:flex;align-items:center;justify-content:center}
+.pk-cara li b{font-weight:500}
+.pk-cara li span{font-size:14px;color:rgba(251,248,243,.78)}
+
+/* Detail */
+.pk-detail{gap:22px;padding-bottom:96px}
+.pk-catatan-contoh{margin:0;background:var(--oranye-muda);color:var(--oranye-gelap);font-size:14px;padding:10px 14px;border-radius:14px}
+.pk-kepala{display:flex;flex-direction:column;gap:18px}
+.pk-sampul.besar{border-radius:22px;box-shadow:var(--bayangan)}
+.pk-kepala-teks{display:flex;flex-direction:column;gap:10px}
+.pk-kepala h1{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.1}
+.pk-desk{color:var(--teks);margin:0;font-size:17px}
+.pk-harga{margin:0;font-family:var(--serif);font-size:32px;line-height:1;color:var(--oranye-gelap)}
+.pk-harga.gratis,.pk-bilah b.gratis{color:var(--hijau-2)}
+.pk-bagian{display:flex;flex-direction:column;gap:12px}
+.pk-bagian h2{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.15}
+.pk-nomor{margin:0;padding:0;list-style:none;counter-reset:n;background:var(--krem-terang);border-radius:18px;box-shadow:var(--bayangan);overflow:hidden}
+.pk-nomor li{counter-increment:n;display:flex;gap:12px;align-items:baseline;padding:12px 16px;border-bottom:1px solid var(--garis);color:var(--teks)}
+.pk-nomor li:last-child{border-bottom:0}
+.pk-nomor li::before{content:counter(n,decimal-leading-zero);font-family:var(--serif);color:var(--oranye-tombol);font-size:18px;flex:none}
+.pk-cuplikan{background:var(--krem-terang);border:1.5px dashed var(--garis);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:12px}
+.pk-cuplikan img{width:100%;border-radius:12px;display:block}
+.pk-cuplikan p{margin:0;font-family:ui-monospace,Menlo,monospace;font-size:14px;line-height:1.6;color:var(--tinta)}
+.pk-detail .panel-ajak{margin-top:0}
+.pk-bilah{position:fixed;left:0;right:0;bottom:0;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,243,.96);backdrop-filter:blur(8px);box-shadow:0 -6px 20px rgba(18,56,43,.10)}
+.pk-bilah div{display:flex;flex-direction:column;min-width:0}
+.pk-bilah small{font-size:12px;color:var(--abu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pk-bilah b{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.1;color:var(--oranye-gelap)}
+.pk-bilah .tombol{min-height:44px}
+
+/* Tablet */
+@media (min-width:600px){
+  .pk-daftar{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pk-cara ol{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pk-cara li{grid-template-columns:minmax(0,1fr);row-gap:6px}
+  .pk-cara li::before{grid-row:auto}
+  .pk-kepala h1{font-size:42px}
+}
+/* Desktop */
+@media (min-width:960px){
+  .pk-daftar{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .pk-detail{max-width:960px;padding-bottom:40px}
+  .pk-kepala{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+  .pk-kepala h1{font-size:48px}
+  .pk-bilah{display:none}
+  .pk-cara{padding:28px}
+}
+@media (max-width:959px){body:has(.pk-bilah){padding-bottom:72px}}
