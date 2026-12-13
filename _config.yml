@@ -6,9 +6,9 @@ author: Agus
 # Kalimat pendek di judul Beranda saat link dibagikan atau muncul di Google.
 tagline: "Belajar AI dari HP"
 
-# Alamat website. Sementara di GitHub Pages (repo Belajar-ai). Setelah domain .my.id tersambung: url jadi https://namadomain.my.id dan baseurl jadi "".
-url: "https://agustriyadi.github.io"
-baseurl: "/Belajar-ai"
+# Alamat website: domain catatanai.my.id (dibeli di Sumopod, 13 Des 2026). baseurl kosong karena website ada di akar domain.
+url: "https://catatanai.my.id"
+baseurl: ""
 
 # Link Telegram, foto, media sosial, dan GoatCounter ada di _data/pengaturan.yml
 # supaya bisa diubah dari HP lewat Pages CMS.
