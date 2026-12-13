@@ -79,7 +79,7 @@ menu: beranda
 
 {% if site.data.karya.karya.size > 0 %}
 <section class="wadah bagian karyaku">
-  <div class="judul-baris"><h2>Karyaku</h2></div>
+  <div class="judul-baris"><h2>Karya</h2></div>
   <div class="daftar-karya{% if site.data.karya.karya.size == 1 %} satu{% endif %}">
     {% for k in site.data.karya.karya %}
     {% if k.link.size > 0 %}<a class="karya" href="{{ k.link }}">{% else %}<div class="karya">{% endif %}
