@@ -5,7 +5,7 @@ description: Panduan dan paket prompt dari Agus untuk belajar bikin konten pakai
 permalink: /produk/
 menu: produk
 ---
-<link rel="stylesheet" href="{{ '/assets/css/produk.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/produk.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% assign daftar = site.produk | where_exp: "p", "p.contoh != true" | sort: "urutan" %}
 <div class="wadah halaman produk-v2">
   <header class="halaman-kepala">

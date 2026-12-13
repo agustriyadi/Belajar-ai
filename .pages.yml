@@ -141,7 +141,7 @@ content:
         label: Link grup Telegram
         type: string
       - name: foto
-        label: Foto profil (boleh tanpa wajah, di bawah 200 KB)
+        label: Foto profil (boleh tanpa wajah; persegi, sekitar 440 px, di bawah 50 KB)
         type: image
       - name: sedang_belajar
         label: Sedang aku pelajari

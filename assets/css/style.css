@@ -508,3 +508,15 @@ a.karya:hover{background:#fff;color:var(--tinta)}
   .profil-foto{height:390px}
   .profil .kaca{margin-left:-150px}
 }
+
+/* Tahap 5 (13 Des 2026): foto profil versi ringan, Karyaku satu kolom kalau isinya satu. */
+picture.foto{display:block;width:100%;height:100%}
+picture.foto img{width:100%;height:100%;object-fit:cover}
+@media (min-width:760px){.daftar-karya.satu{grid-template-columns:minmax(0,1fr);max-width:640px}}
+/* Tahap 5: pembuka Beranda di laptop lebih rapat (jarak atas-bawah dan foto sedikit dikecilkan). */
+@media (min-width:1024px){
+  .profil{gap:40px;padding-top:32px;padding-bottom:36px}
+  .profil-foto{flex:0 0 360px;height:360px}
+  .profil .kaca{width:280px;height:280px;margin-left:-140px;top:16px}
+  .kenalan{max-width:560px}
+}

@@ -11,7 +11,7 @@ menu: tentang
     <div class="kenal-foto">
       <div class="kaca kaca-besar">
         <div class="kaca-isi">
-          {% if site.data.pengaturan.foto.size > 0 %}<img src="{{ site.data.pengaturan.foto | relative_url }}" alt="Foto {{ site.author }}" width="240" height="240">
+          {% if site.data.pengaturan.foto.size > 0 %}{% include foto.html alt="Foto Agus" %}
           {% else %}<div class="foto-kosong">{% include ikon.html n='orang' %}<span>Fotomu di sini</span></div>{% endif %}
         </div>
       </div>

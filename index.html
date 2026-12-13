@@ -7,7 +7,7 @@ menu: beranda
   <div class="profil-foto">
     <div class="kaca">
       <div class="kaca-isi">
-        {% if site.data.pengaturan.foto.size > 0 %}<img src="{{ site.data.pengaturan.foto | relative_url }}" alt="Foto Agus" width="220" height="220">
+        {% if site.data.pengaturan.foto.size > 0 %}{% include foto.html alt="Foto Agus" %}
         {% else %}<div class="foto-kosong">{% include ikon.html n="orang" %}<span>Fotomu di sini,<br>boleh tanpa wajah</span></div>{% endif %}
       </div>
     </div>
@@ -55,7 +55,7 @@ menu: beranda
 {% if site.data.karya.karya.size > 0 %}
 <section class="wadah bagian karyaku">
   <div class="judul-baris"><h2>Karyaku</h2></div>
-  <div class="daftar-karya">
+  <div class="daftar-karya{% if site.data.karya.karya.size == 1 %} satu{% endif %}">
     {% for k in site.data.karya.karya %}
     {% if k.link.size > 0 %}<a class="karya" href="{{ k.link }}">{% else %}<div class="karya">{% endif %}
       <span class="karya-gambar">{% if k.gambar.size > 0 %}<img src="{{ k.gambar | relative_url }}" alt="" width="64" height="64" loading="lazy">{% elsif k.logo_simpanai %}{% include logo.html id="karya" %}{% else %}{% include ikon.html n="kilau" %}{% endif %}</span>

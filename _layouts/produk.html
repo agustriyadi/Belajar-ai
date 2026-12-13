@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<link rel="stylesheet" href="{{ '/assets/css/produk.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/produk.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% assign p = page %}{% assign ada_link = p.link | strip | size %}
 {% if p.contoh %}
 <article class="wadah halaman produk-v2">
