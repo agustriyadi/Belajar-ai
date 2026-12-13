@@ -292,3 +292,50 @@ p{margin:0}
   .kaca.kaca-kecil{width:180px;height:180px;flex:none}
   .daftar-produk{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 }
+
+/* Tentang Aku v2 (13 Des 2026): kartu kenalan, angka, perjalanan. Dibuat pendek untuk HP. */
+.halaman.tentang{gap:22px}
+.kenal-kartu{position:relative;overflow:hidden;background:radial-gradient(circle at 90% 10%,rgba(240,99,58,.35),transparent 42%),linear-gradient(160deg,var(--hijau-2),var(--hijau));color:var(--krem-terang);border-radius:26px;padding:20px 18px;box-shadow:var(--bayangan);display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.kenal-foto{position:relative;width:150px;height:150px;flex:none}
+.kaca.kaca-besar{position:relative;left:auto;top:auto;margin:0;width:100%;height:100%;padding:8px;background:linear-gradient(135deg,rgba(251,248,243,.55),rgba(220,232,225,.15) 45%,rgba(240,99,58,.85))}
+.k1{--c:var(--oranye);width:20px;height:20px;right:-4px;top:12px}
+.k2{--c:var(--krem-terang);width:12px;height:12px;left:2px;bottom:16px;opacity:.8}
+.kenal-teks{display:flex;flex-direction:column;align-items:center;gap:6px}
+.status{display:inline-flex;align-items:center;gap:8px;background:rgba(251,248,243,.1);border:1px solid rgba(251,248,243,.2);border-radius:999px;padding:5px 12px;font-size:13px;line-height:1.3;color:var(--krem-terang)}
+.nyala{width:8px;height:8px;border-radius:999px;background:#5BD08A;box-shadow:0 0 0 3px rgba(91,208,138,.25);flex:none}
+.kenal-kartu h1{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.1;color:var(--krem-terang);display:flex;align-items:center;gap:10px;margin-top:4px}
+.kenal-kartu .titik{width:11px;height:11px;flex:none;box-shadow:0 0 0 4px rgba(240,99,58,.3)}
+.kenal-kartu .peran{color:rgba(251,248,243,.82);font-size:15px;max-width:440px;margin:0}
+.kenal-tombol{margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}
+.bulat-sosial{width:44px;height:44px;border-radius:999px;display:flex;align-items:center;justify-content:center;background:rgba(251,248,243,.1);border:1px solid rgba(251,248,243,.2);color:var(--krem-terang)}
+.bulat-sosial:hover{background:var(--krem-terang);color:var(--hijau)}
+.bulat-sosial svg{width:19px;height:19px}
+.angka-baris{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.angka-baris div{background:var(--krem-terang);border-radius:16px;padding:12px 8px;box-shadow:var(--bayangan);display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.angka-baris b{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1;color:var(--oranye-gelap)}
+.angka-baris span{font-size:12px;line-height:1.35;color:var(--abu)}
+.nomor-bagian{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--abu);margin-bottom:10px}
+.nomor-bagian span{font-family:var(--serif);font-weight:400;font-size:15px;letter-spacing:0;color:#fff;background:var(--oranye-tombol);border-radius:999px;min-width:34px;height:26px;display:inline-flex;align-items:center;justify-content:center}
+.nomor-bagian::after{content:"";flex:1;height:1px;background:var(--garis)}
+.isi-tulisan .nomor-bagian{margin-bottom:-4px}
+.jejak{list-style:none;margin:0;padding:12px 16px 12px 38px;position:relative;display:flex;flex-direction:column;gap:12px;background:var(--krem-terang);border-radius:18px;box-shadow:var(--bayangan)}
+.jejak::before{content:"";position:absolute;left:22px;top:22px;bottom:22px;width:2px;background:var(--garis)}
+.jejak li{position:relative;display:flex;flex-direction:column;line-height:1.3}
+.jejak li::before{content:"";position:absolute;left:-22px;top:4px;width:12px;height:12px;border-radius:999px;background:var(--krem-terang);border:3px solid var(--hijau-2)}
+.jejak li.sekarang::before{background:var(--oranye);border-color:var(--oranye-muda)}
+.jejak-waktu{font-size:12px;font-weight:500;color:var(--oranye-gelap)}
+.jejak b{font-weight:500;font-size:16px}
+.janji{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.janji li{background:var(--hijau-muda);color:var(--hijau);font-size:14px;font-weight:500;padding:7px 12px;border-radius:999px}
+.tentang .strip-telegram{margin:0}
+@media (min-width:760px){
+  .kenal-kartu{flex-direction:row;text-align:left;gap:32px;padding:30px}
+  .kenal-foto{width:200px;height:200px}
+  .kenal-teks{align-items:flex-start}
+  .kenal-tombol{justify-content:flex-start}
+  .kenal-kartu h1{font-size:46px}
+  .angka-baris{gap:16px}
+  .angka-baris div{padding:18px}
+  .angka-baris b{font-size:34px}
+  .angka-baris span{font-size:14px}
+}

@@ -6,38 +6,57 @@ permalink: /tentang/
 menu: tentang
 ---
 <div class="wadah halaman tentang">
-  <header class="tentang-kepala">
-    <div class="kaca kaca-kecil">
-      <div class="kaca-isi">
-        {% if site.data.pengaturan.foto.size > 0 %}<img src="{{ site.data.pengaturan.foto | relative_url }}" alt="Foto {{ site.author }}">
-        {% else %}<div class="foto-kosong">{% include ikon.html n='orang' %}<span>Fotomu di sini</span></div>{% endif %}
+
+  <header class="kenal-kartu">
+    <div class="kenal-foto">
+      <div class="kaca kaca-besar">
+        <div class="kaca-isi">
+          {% if site.data.pengaturan.foto.size > 0 %}<img src="{{ site.data.pengaturan.foto | relative_url }}" alt="Foto {{ site.author }}" width="240" height="240">
+          {% else %}<div class="foto-kosong">{% include ikon.html n='orang' %}<span>Fotomu di sini</span></div>{% endif %}
+        </div>
       </div>
+      <span class="bola k1"></span><span class="bola k2"></span>
     </div>
-    <div>
+    <div class="kenal-teks">
+      {% if site.data.pengaturan.sedang_belajar.size > 0 %}<p class="status"><span class="nyala" aria-hidden="true"></span>Lagi belajar: {{ site.data.pengaturan.sedang_belajar }}</p>{% endif %}
       <h1>Halo, aku Agus<span class="titik" aria-hidden="true"></span></h1>
       <p class="peran">Pekerja harian yang lagi belajar pakai AI buat bikin konten, semuanya dari HP.</p>
+      <div class="kenal-tombol">
+        <a class="tombol oranye" href="{{ '/semua-catatan/' | relative_url }}">{% include ikon.html n="buku" %}Baca catatanku</a>
+        {% for s in site.data.pengaturan.sosial %}{% if s.url.size > 0 %}<a class="bulat-sosial" href="{{ s.url }}" aria-label="{{ s.nama }}">{% include ikon.html n=s.ikon %}</a>{% endif %}{% endfor %}
+      </div>
     </div>
   </header>
 
-  <div class="isi-tulisan">
-    <h2>Ceritaku</h2>
-    <p>Sehari-hari aku kerja harian, kadang di kebun kelapa. Jadwalnya nggak tentu, jadi belajarnya curi-curi waktu di sela kerja.</p>
-    <p>Aku suka teknologi dari dulu. Waktu kenal AI, aku penasaran: bisa nggak orang biasa seperti aku bikin konten yang bagus cuma pakai HP?</p>
-
-    <h2>Kenapa website ini ada</h2>
-    <p>Banyak tutorial AI pakai istilah susah dan laptop mahal. Di sini aku tulis apa adanya: alat yang aku coba, langkahnya, hasilnya, dan yang gagal. Biar kamu nggak perlu bingung sendirian.</p>
-
-    <h2>Yang bisa kamu harapkan</h2>
-    <ul class="daftar-centang">
-      <li>Catatan baru tiap minggu, ditulis dari pengalaman sendiri</li>
-      <li>Alat gratis diutamakan, yang bayar selalu ditandai</li>
-      <li>Bahasa santai, istilah teknis dijelaskan</li>
-    </ul>
+  <div class="angka-baris">
+    <div><b>{{ site.posts.size }}</b><span>Catatan ditulis</span></div>
+    <div><b>1 HP</b><span>Alat utama belajar</span></div>
+    <div><b>5</b><span>Platform konten Simpanai</span></div>
   </div>
 
-  <aside class="panel-ajak">
-    <h2>Yuk ngobrol</h2>
-    <p>Gabung grup Telegram buat tanya, cerita, atau pamer hasil konten AI-mu.</p>
-    {% include tombol-telegram.html %}
-  </aside>
+  <section class="isi-tulisan">
+    <p class="nomor-bagian"><span>01</span>Ceritaku</p>
+    <p>Sehari-hari aku kerja harian, kadang di kebun kelapa, jadi belajarnya curi-curi waktu. Aku penasaran: bisa nggak orang biasa seperti aku bikin konten bagus cuma pakai HP? Di sini aku catat yang berhasil dan yang gagal, apa adanya.</p>
+  </section>
+
+  <section>
+    <p class="nomor-bagian"><span>02</span>Perjalananku</p>
+    <ol class="jejak">
+      <li><span class="jejak-waktu">2024 – 2025</span><b>Kerja di gudang</b></li>
+      <li><span class="jejak-waktu">2026</span><b>Mulai konten AI di Simpanai</b></li>
+      <li class="sekarang"><span class="jejak-waktu">Des 2026</span><b>Bikin website ini, dibantu AI</b></li>
+    </ol>
+  </section>
+
+  <ul class="janji">
+    <li>Catatan tiap minggu</li>
+    <li>Alat gratis diutamakan</li>
+    <li>Bahasa santai</li>
+  </ul>
+
+  <div class="strip-telegram">
+    <span class="ikon-kotak">{% include ikon.html n="telegram" %}</span>
+    <span class="strip-teks"><b>Yuk ngobrol di Telegram</b><small>Tanya, cerita, atau pamer hasil konten AI-mu.</small></span>
+    <a class="tombol oranye" href="{{ site.data.pengaturan.telegram_url }}">Gabung{% include ikon.html n="panah" %}</a>
+  </div>
 </div>
