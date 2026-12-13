@@ -456,3 +456,19 @@ h1,h2,h3{letter-spacing:-.02em}
 .profil h1{font-size:34px}
 @media (min-width:760px){.profil h1{font-size:44px}}
 @media (min-width:1024px){.profil h1{font-size:52px}}
+
+/* Karyaku di Beranda (13 Des 2026): yang sudah jadi, lagi dibuat, dan gagal */
+.karyaku{margin-top:28px;padding-bottom:16px}
+@media (min-width:760px){.karyaku{margin-top:40px;padding-bottom:24px}}
+.daftar-karya{display:grid;gap:12px}
+.karya{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--krem-terang);border-radius:18px;box-shadow:var(--bayangan);text-decoration:none;color:var(--tinta)}
+a.karya:hover{background:#fff;color:var(--tinta)}
+.karya-gambar{width:64px;height:64px;border-radius:16px;overflow:hidden;flex:none;display:flex;align-items:center;justify-content:center;background:var(--hijau);color:var(--oranye)}
+.karya-gambar img,.karya-gambar .logo-ikon{width:64px;height:64px;display:block;object-fit:cover}
+.karya-teks{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.karya-teks b{font-weight:700;font-size:18px;line-height:1.25;overflow-wrap:anywhere}
+.karya-teks small{color:var(--abu);font-size:14px;line-height:1.45}
+.karya-status{align-self:flex-start;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--hijau);color:var(--krem-terang)}
+.karya-status.proses{background:var(--krem);color:var(--tinta)}
+.karya-status.gagal{background:#f3d9cf;color:#7a2e12}
+@media (min-width:760px){.daftar-karya{grid-template-columns:repeat(2,1fr)}}

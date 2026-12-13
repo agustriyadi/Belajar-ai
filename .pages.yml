@@ -100,6 +100,38 @@ content:
         label: Urutan tampil (1 paling atas)
         type: number
 
+  - name: karyaku
+    label: Karyaku
+    type: file
+    path: _data/karya.yml
+    fields:
+      - name: karya
+        label: Karyaku (paling atas tampil pertama)
+        type: object
+        list: true
+        fields:
+          - name: nama
+            label: Nama karya
+            type: string
+            required: true
+          - name: kalimat
+            label: Satu kalimat tentang karya ini
+            type: text
+          - name: status
+            label: Status
+            type: select
+            options:
+              values: [Sudah jadi, Lagi dibuat, Gagal]
+          - name: link
+            label: Link karya (boleh kosong)
+            type: string
+          - name: gambar
+            label: Gambar kecil (persegi, di bawah 200 KB, boleh kosong)
+            type: image
+          - name: logo_simpanai
+            label: Pakai logo Simpanai sebagai gambar
+            type: boolean
+
   - name: pengaturan
     label: Pengaturan website
     type: file

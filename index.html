@@ -24,7 +24,7 @@ menu: beranda
     <p class="peran">Aku Agus, pekerja harian dan kreator Simpanai.</p>
     <div class="kenalan">
       <p>Belajarnya curi-curi waktu di sela kerja, kadang di kebun kelapa.</p>
-      <p class="kenalan-tegas">Di sini aku catat yang berhasil dan yang gagal, apa adanya, biar kamu yang baru mulai bisa ikut belajar.</p>
+      <p class="kenalan-tegas">Di sini aku catat yang aku pelajari, yang sudah jadi karya, dan yang gagal, apa adanya, biar kamu yang baru mulai bisa ikut belajar.</p>
     </div>
     <div class="tombol-dua">
       {% if unggulan %}<a class="tombol utama" href="{{ unggulan.url | relative_url }}">{% include ikon.html n="buku" %}Baca catatan terbaru{% include ikon.html n="panah" %}</a>{% endif %}
@@ -50,9 +50,26 @@ menu: beranda
     {% assign ada_resep = site.posts | where: "label", "Resep Prompt" | size %}{% if ada_resep > 0 %}<a href="{{ '/semua-catatan/' | relative_url }}#resep-prompt"><span class="ikon-kotak gelap">{% include ikon.html n="resep" %}</span><span><b>Resep Prompt</b><small>Kalimat perintah ke AI yang sudah aku coba</small></span>{% include ikon.html n="kanan" %}</a>{% endif %}
     <a href="{{ '/produk/' | relative_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="tas" %}</span><span><b>Produk</b><small>Panduan dan kumpulan prompt dariku</small></span>{% include ikon.html n="kanan" %}</a>
     <a href="{{ '/tentang/' | relative_url }}"><span class="ikon-kotak">{% include ikon.html n="orang" %}</span><span><b>Tentang Aku</b><small>Siapa aku dan kenapa belajar AI</small></span>{% include ikon.html n="kanan" %}</a>
-    {% if site.data.pengaturan.simpanai_url.size > 0 %}<a href="{{ site.data.pengaturan.simpanai_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="kilau" %}</span><span><b>Situs Simpanai</b><small>Website utama Simpanai, rumah kontenku</small></span>{% include ikon.html n="kanan" %}</a>{% endif %}
   </nav>
 </section>
+
+{% if site.data.karya.karya.size > 0 %}
+<section class="wadah bagian karyaku">
+  <div class="judul-baris"><h2>Karyaku</h2></div>
+  <div class="daftar-karya">
+    {% for k in site.data.karya.karya %}
+    {% if k.link.size > 0 %}<a class="karya" href="{{ k.link }}">{% else %}<div class="karya">{% endif %}
+      <span class="karya-gambar">{% if k.gambar.size > 0 %}<img src="{{ k.gambar | relative_url }}" alt="" width="64" height="64" loading="lazy">{% elsif k.logo_simpanai %}{% include logo.html id="karya" %}{% else %}{% include ikon.html n="kilau" %}{% endif %}</span>
+      <span class="karya-teks">
+        {% if k.status.size > 0 %}<span class="karya-status{% if k.status == 'Gagal' %} gagal{% elsif k.status == 'Lagi dibuat' %} proses{% endif %}">{{ k.status }}</span>{% endif %}
+        <b>{{ k.nama }}</b>
+        {% if k.kalimat.size > 0 %}<small>{{ k.kalimat }}</small>{% endif %}
+      </span>
+      {% if k.link.size > 0 %}{% include ikon.html n="kanan" %}</a>{% else %}</div>{% endif %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
 
 {% if site.data.pengaturan.sedang_belajar.size > 0 %}
 <section class="wadah">

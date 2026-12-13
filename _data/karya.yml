@@ -1,0 +1,8 @@
+# Karyaku: yang sudah jadi, yang lagi dibuat, dan yang gagal. Diedit lewat Pages CMS menu "Karyaku".
+karya:
+  - nama: simpanai.my.id
+    kalimat: Karya terbesarku sejauh ini. Website utama Simpanai, rumah kontenku.
+    status: Sudah jadi
+    link: https://simpanai.my.id
+    logo_simpanai: true
+    gambar: ""
