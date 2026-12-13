@@ -2,7 +2,7 @@
 title: "Website jadi, tapi pengunjung bingung"
 label: "Praktik Konten"
 description: "Website-ku sudah online, tapi orang yang baru masuk nggak tahu ini website apa. Begini aku benerinnya."
-date: 2026-12-13 14:05:00 +0700
+date: 2026-12-13 13:00:00 +0700
 ---
 Website-ku sudah online, tapi ada masalah: orang yang baru pertama masuk nggak tahu ini website apa.
 
