@@ -546,3 +546,29 @@ picture.foto img{width:100%;height:100%;object-fit:cover}
 .bawah-menu.bawah-teks a{min-height:40px;padding:0;background:none;border:0;border-radius:0;font-size:15px;color:rgba(251,248,243,.88);text-decoration:underline;text-decoration-color:rgba(251,248,243,.3);text-underline-offset:4px}
 .bawah-menu.bawah-teks a:hover,.bawah-menu.bawah-teks a:focus-visible{background:none;color:#fff;text-decoration-color:var(--oranye)}
 @media (min-width:760px){.bawah-menu.bawah-teks{justify-content:flex-end}}
+
+/* Produk di Beranda (13 Des 2026): maks 3 produk di atas Karyaku + tombol ke halaman Produk */
+.produk-beranda{margin-top:28px;padding-bottom:16px;display:flex;flex-direction:column}
+.produk-beranda + .karyaku{margin-top:8px}
+.daftar-pb{display:grid;gap:12px}
+.pb{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--krem-terang);border-radius:18px;box-shadow:var(--bayangan);text-decoration:none;color:var(--tinta)}
+.pb:hover{background:#fff;color:var(--tinta)}
+.pb>svg{width:20px;height:20px;flex:none;color:var(--tinta)}
+.pb-sampul{width:64px;height:64px;border-radius:16px;overflow:hidden;flex:none;display:flex;align-items:center;justify-content:center;color:var(--krem-terang);background:radial-gradient(circle at 85% 20%,rgba(240,99,58,.45),transparent 50%),linear-gradient(160deg,var(--hijau-2),var(--hijau))}
+.pb-sampul svg{width:28px;height:28px}
+.pb-sampul img{width:64px;height:64px;object-fit:cover;display:block}
+.pb-teks{flex:1;display:flex;flex-direction:column;gap:4px;min-width:0}
+.pb-atas{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pb-harga{font-size:13px;font-weight:700;line-height:1;padding:5px 10px;border-radius:999px;background:var(--oranye-muda);color:var(--oranye-gelap)}
+.pb-harga.gratis{background:var(--oranye-tombol);color:#fff}
+.pb-format{font-size:13px;font-weight:500;line-height:1;padding:5px 10px;border-radius:999px;background:var(--hijau-muda);color:var(--hijau)}
+.pb-teks b{font-weight:700;font-size:17px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pb-teks small{color:var(--abu);font-size:13px}
+.pb-semua{margin-top:14px;min-height:48px;border-radius:999px;align-self:stretch}
+@media (min-width:760px){
+  .produk-beranda{margin-top:40px;padding-bottom:24px}
+  .daftar-pb{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .daftar-pb.satu{grid-template-columns:minmax(0,1fr)}
+  .pb-semua{align-self:flex-end;padding:0 22px}
+}
+@media (min-width:1024px){.daftar-pb:has(.pb:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}}

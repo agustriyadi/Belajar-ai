@@ -102,6 +102,9 @@ content:
       - name: urutan
         label: Urutan tampil (1 paling atas)
         type: number
+      - name: urutan_beranda
+        label: Urutan di Beranda (1 paling depan, maks 3 tampil). Isi sesuai produk paling laku di dashboard Lynk.id. Kosongkan = ikut Urutan tampil
+        type: number
 
   - name: karyaku
     label: Karyaku

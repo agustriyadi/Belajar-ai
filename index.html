@@ -52,6 +52,31 @@ menu: beranda
   {% if unggulan %}<a class="lihat-semua" href="{{ '/semua-catatan/' | relative_url }}">Lihat semua catatan {% include ikon.html n="kanan" %}</a>{% endif %}
 </section>
 
+{% comment %} Produk di Beranda: maksimal 3. Yang diisi "Urutan di Beranda" tampil duluan (1 paling depan), sisanya ikut "Urutan tampil". Produk "Masih contoh?" tidak ikut tampil. {% endcomment %}
+{% assign produk_asli = site.produk | where_exp: "p", "p.contoh != true" %}
+{% assign pb_pilihan = produk_asli | where_exp: "p", "p.urutan_beranda != nil and p.urutan_beranda != ''" | sort: "urutan_beranda" %}
+{% assign pb_lain = produk_asli | where_exp: "p", "p.urutan_beranda == nil or p.urutan_beranda == ''" | sort: "urutan" %}
+{% assign produk_beranda = pb_pilihan | concat: pb_lain %}
+{% if produk_beranda.size > 0 %}
+<section class="wadah bagian produk-beranda">
+  <div class="judul-baris"><h2>Produk</h2></div>
+  <div class="daftar-pb{% if produk_beranda.size == 1 %} satu{% endif %}">
+    {% for p in produk_beranda limit: 3 %}
+    <a class="pb" href="{{ p.url | relative_url }}">
+      <span class="pb-sampul">{% if p.gambar %}<img src="{{ p.gambar | relative_url }}" alt="" width="72" height="72" loading="lazy">{% else %}{% include ikon.html n="tas" %}{% endif %}</span>
+      <span class="pb-teks">
+        <span class="pb-atas">{% if p.harga.size > 0 %}<span class="pb-harga{% if p.harga == 'Gratis' %} gratis{% endif %}">{{ p.harga }}</span>{% endif %}{% if p.format.size > 0 %}<span class="pb-format">{{ p.format }}</span>{% endif %}</span>
+        <b>{{ p.title }}</b>
+        {% if p.link.size == 0 %}<small>Segera hadir</small>{% endif %}
+      </span>
+      {% include ikon.html n="kanan" %}
+    </a>
+    {% endfor %}
+  </div>
+  <a class="tombol kedua pb-semua" href="{{ '/produk/' | relative_url }}">{% include ikon.html n="tas" %}Lihat semua produk{% include ikon.html n="panah" %}</a>
+</section>
+{% endif %}
+
 {% if site.data.karya.karya.size > 0 %}
 <section class="wadah bagian karyaku">
   <div class="judul-baris"><h2>Karyaku</h2></div>
