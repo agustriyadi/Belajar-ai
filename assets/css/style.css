@@ -339,3 +339,59 @@ p{margin:0}
   .angka-baris b{font-size:34px}
   .angka-baris span{font-size:14px}
 }
+
+/* Responsif v3 (13 Des 2026): HP besar, tablet dan desktop lebar.
+   Tampilan HP (di bawah 560px) tidak diubah. */
+
+/* HP besar dan tablet kecil: foto tetap rapat, tombol berdampingan */
+@media (min-width:560px){
+  .profil-foto{width:100%;max-width:380px;margin:0 auto}
+  .tombol-dua{flex-direction:row;flex-wrap:wrap}
+  .tombol-dua .tombol{flex:1 1 auto;white-space:nowrap}
+  .panel-ajak .tombol{align-self:flex-start;padding:0 28px}
+}
+
+/* Kaki: jarak kiri-kanan sama dengan isi halaman */
+@media (min-width:760px){
+  .bawah-isi{padding:40px 40px 28px}
+}
+
+/* Tablet (760-1023px): foto lebih kecil, kartu 2 kolom */
+@media (min-width:760px) and (max-width:1023px){
+  .profil{gap:28px;padding-top:28px}
+  .profil-foto{flex:0 0 300px;max-width:none;margin:0;height:300px}
+  .kaca{width:240px;height:240px;margin-left:-140px;top:20px}
+  .lencana{top:188px}
+  .b3{top:272px}
+  .profil h1{font-size:60px}
+  .tombol-dua{flex-direction:column}
+  .tombol-dua .tombol{flex:none}
+  .unggulan-judul{font-size:30px}
+  .daftar-kartu{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kartu-gambar{aspect-ratio:16/10}
+  .kartu h3{font-size:17px}
+  .langkah div{padding:18px}
+  .bawah-isi{grid-template-columns:minmax(0,1fr);gap:24px}
+  .bawah-menu{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+
+/* Desktop (1024px ke atas): isi lebih lebar, huruf lebih besar */
+@media (min-width:1024px){
+  .wadah{max-width:1120px}
+  .halaman,.tulisan{max-width:800px}
+  .profil{gap:56px;padding-top:48px;padding-bottom:56px}
+  .profil-foto{flex:0 0 440px;max-width:none;margin:0;height:390px}
+  .kaca{width:320px;height:320px;margin-left:-190px}
+  .lencana{top:250px}
+  .b3{top:356px}
+  .profil h1{font-size:80px}
+  .kenalan{font-size:18px}
+  .tombol-dua .tombol{flex:none}
+  .unggulan{min-height:320px;padding:26px}
+  .unggulan-judul{font-size:38px}
+  .baris-link a{padding:14px 18px}
+  .bagian h2{font-size:42px}
+  .daftar-kartu{gap:20px}
+  .kartu-isi{padding:14px}
+  .langkah{gap:20px}
+}
