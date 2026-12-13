@@ -1,5 +1,5 @@
 ---
-title: "Website pertamaku jadi dalam 2 hari, dibantu AI 😳"
+title: "Website pertamaku jadi dalam 2 hari, dibantu AI"
 label: "Praktik Konten"
 description: "Dari nol sampai catatanai.my.id online dalam 2 hari, termasuk ganti desain 3 kali."
 ---
