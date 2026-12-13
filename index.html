@@ -11,13 +11,7 @@ menu: beranda
         {% else %}<div class="foto-kosong">{% include ikon.html n="orang" %}<span>Fotomu di sini,<br>boleh tanpa wajah</span></div>{% endif %}
       </div>
     </div>
-    {% assign ada_sosial = false %}{% for s in site.data.pengaturan.sosial %}{% if s.url.size > 0 %}{% assign ada_sosial = true %}{% endif %}{% endfor %}
-    {% if ada_sosial or site.pratinjau %}
-    <nav class="sosial" aria-label="Media sosial">
-      <a href="{{ site.data.pengaturan.telegram_url }}" aria-label="Grup Telegram" class="aktif">{% include ikon.html n="telegram" %}</a>
-      {% for s in site.data.pengaturan.sosial %}{% if s.url.size > 0 or site.pratinjau %}<a href="{% if s.url.size > 0 %}{{ s.url }}{% else %}#{% endif %}" aria-label="{{ s.nama }}">{% include ikon.html n=s.ikon %}</a>{% endif %}{% endfor %}
-    </nav>
-    {% endif %}
+    {% include sosial.html %}
   </div>
   <div class="profil-teks">
     <h1>Catatan jujur belajar AI buat bikin konten</h1>

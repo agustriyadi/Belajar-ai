@@ -22,8 +22,8 @@ menu: tentang
       <p class="peran">Pekerja harian yang lagi belajar pakai AI buat bikin konten.</p>
       <div class="kenal-tombol">
         <a class="tombol oranye" href="{{ '/semua-catatan/' | relative_url }}">{% include ikon.html n="buku" %}Baca catatanku</a>
-        {% for s in site.data.pengaturan.sosial %}{% if s.url.size > 0 %}<a class="bulat-sosial" href="{{ s.url }}" aria-label="{{ s.nama }}">{% include ikon.html n=s.ikon %}</a>{% endif %}{% endfor %}
       </div>
+      {% include sosial.html gelap=true %}
     </div>
   </header>
 

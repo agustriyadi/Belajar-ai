@@ -69,12 +69,6 @@ layout: default
     {% for t in p.tanya %}<details><summary>{{ t.q }}</summary><p>{{ t.a }}</p></details>{% endfor %}
   </section>{% endif %}
 
-  <aside class="panel-ajak">
-    <h2>Masih ragu?</h2>
-    <p>Tanya dulu di grup Telegram sebelum beli. Aku jawab langsung.</p>
-    {% include tombol-telegram.html %}
-  </aside>
-
   <div class="pk-bilah" aria-label="Harga dan tombol beli">
     <div><small>{{ p.title }}</small><b class="{% if p.harga == 'Gratis' %}gratis{% endif %}">{{ p.harga }}</b></div>
     {% if ada_link > 0 %}<a class="tombol oranye" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.tombol | default: "Beli" }}</a>

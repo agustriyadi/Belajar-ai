@@ -487,3 +487,24 @@ a.karya:hover{background:#fff;color:var(--tinta)}
   .unggulan-bawah{max-width:720px;padding-right:80px}
   .terbaru h2{font-size:32px}
 }
+
+/* Tahap 4 (13 Des 2026): ikon sosial satu baris yang sama di Beranda dan Tentang Aku. Oranye hanya saat disentuh. */
+.sosial-baris{display:flex;flex-wrap:nowrap;justify-content:center;gap:10px}
+.sosial-baris a{width:44px;height:44px;flex:none;border-radius:999px;display:flex;align-items:center;justify-content:center;background:var(--hijau);color:var(--krem-terang);transition:background-color .15s,color .15s}
+.sosial-baris a:hover,.sosial-baris a:focus-visible{background:var(--oranye);color:#fff}
+.sosial-baris svg{width:19px;height:19px}
+.sosial-baris.gelap a{background:rgba(251,248,243,.1);border:1px solid rgba(251,248,243,.2)}
+.sosial-baris.gelap a:hover,.sosial-baris.gelap a:focus-visible{background:var(--oranye);border-color:var(--oranye);color:#fff}
+.profil-foto .sosial-baris{position:absolute;left:0;right:0;bottom:0}
+.profil-foto{height:252px}
+.profil .kaca{margin-left:-85px}
+.kenal-teks .sosial-baris{margin-top:6px}
+@media (min-width:760px){
+  .profil-foto{height:340px}
+  .profil .kaca{margin-left:-125px}
+  .kenal-teks .sosial-baris{justify-content:flex-start}
+}
+@media (min-width:1024px){
+  .profil-foto{height:390px}
+  .profil .kaca{margin-left:-150px}
+}
