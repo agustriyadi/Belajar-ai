@@ -146,6 +146,9 @@ content:
           - name: url
             label: Link (kosongkan kalau belum ada)
             type: string
+      - name: simpanai_url
+        label: Link situs Simpanai (kosongkan untuk sembunyikan)
+        type: string
       - name: goatcounter
         label: Kode GoatCounter (penghitung pengunjung)
         type: string

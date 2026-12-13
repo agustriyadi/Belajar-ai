@@ -1,11 +1,11 @@
 <footer class="bawah">
   <div class="wadah bawah-isi">
     <div class="bawah-atas">
-      <a class="logo bawah-logo" href="{{ '/' | relative_url }}" aria-label="Catatan Belajar AI, ke Beranda">
+      <a class="logo bawah-logo" href="{{ '/' | relative_url }}" aria-label="Catatan Simpanai, ke Beranda">
         {% include logo.html id="bawah" %}
-        <span class="logo-teks">Catatan Belajar <b>AI</b></span>
+        <span class="logo-teks">Catatan <b>Simpanai</b></span>
       </a>
-      <p class="bawah-ajak">Catatan orang biasa belajar AI dari HP. Ada yang mau ditanyakan? Ngobrol di grup.</p>
+      <p class="bawah-ajak">Catatan belajar AI dari HP, bagian dari Simpanai. Ada yang mau ditanyakan? Ngobrol di grup.</p>
       <a class="tombol oranye" href="{{ site.data.pengaturan.telegram_url }}">{% include ikon.html n="telegram" %}Gabung grup Telegram</a>
     </div>
     <nav class="bawah-menu" aria-label="Tautan bawah">
@@ -13,6 +13,7 @@
       <a href="{{ '/semua-catatan/' | relative_url }}">Semua Catatan</a>
       <a href="{{ '/produk/' | relative_url }}">Produk</a>
       <a href="{{ '/tentang/' | relative_url }}">Tentang Aku</a>
+      {% if site.data.pengaturan.simpanai_url.size > 0 %}<a href="{{ site.data.pengaturan.simpanai_url }}">Situs Simpanai</a>{% endif %}
     </nav>
     <div class="bawah-garis">
       <span>© {{ site.time | date: "%Y" }} {{ site.author }} · Dibuat dari HP</span>

@@ -1,6 +1,6 @@
-# Catatan Belajar AI
+# Catatan Simpanai
 
-Website pribadi Agus: catatan belajar AI dan bikin konten dari HP.
+Website pribadi Agus (Simpanai): catatan belajar AI dan bikin konten dari HP. Situs utama: simpanai.my.id
 
 - Dibuat dengan Jekyll, tayang gratis di GitHub Pages.
 - Menulis catatan dari HP: buka Pages CMS, masuk dengan akun GitHub, pilih repository ini, menu **Catatan**, tombol **Add an entry**.

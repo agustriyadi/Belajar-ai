@@ -23,7 +23,7 @@ menu: beranda
   </div>
   <div class="profil-teks">
     <h1>Agus <span class="titik" aria-hidden="true"></span></h1>
-    <p class="peran">AI · Konten · Belajar dari HP</p>
+    <p class="peran">Simpanai · AI · Konten dari HP</p>
     <p class="kenalan">Kerja harian, sambil belajar pakai AI buat bikin konten. Di sini aku catat yang berhasil dan yang gagal, apa adanya.</p>
     <div class="tombol-dua">
       {% include tombol-telegram.html %}
@@ -49,6 +49,7 @@ menu: beranda
     <a href="{{ '/semua-catatan/' | relative_url }}#resep-prompt"><span class="ikon-kotak gelap">{% include ikon.html n="resep" %}</span><span><b>Resep Prompt</b><small>Perintah AI yang sudah aku coba</small></span>{% include ikon.html n="kanan" %}</a>
     <a href="{{ '/produk/' | relative_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="tas" %}</span><span><b>Produk</b><small>Panduan dan paket prompt dariku</small></span>{% include ikon.html n="kanan" %}</a>
     <a href="{{ '/tentang/' | relative_url }}"><span class="ikon-kotak">{% include ikon.html n="orang" %}</span><span><b>Tentang Aku</b><small>Cerita singkatku</small></span>{% include ikon.html n="kanan" %}</a>
+    {% if site.data.pengaturan.simpanai_url.size > 0 %}<a href="{{ site.data.pengaturan.simpanai_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="kilau" %}</span><span><b>Situs Simpanai</b><small>Rumah utama kontenku</small></span>{% include ikon.html n="kanan" %}</a>{% endif %}
   </nav>
 </section>
 
