@@ -372,7 +372,7 @@ p{margin:0}
   .kartu h3{font-size:17px}
   .langkah div{padding:18px}
   .bawah-isi{grid-template-columns:minmax(0,1fr);gap:24px}
-  .bawah-menu{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .bawah-menu{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
 }
 
 /* Desktop (1024px ke atas): isi lebih lebar, huruf lebih besar */
