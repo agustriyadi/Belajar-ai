@@ -18,7 +18,7 @@ menu: tentang
       <span class="bola k1"></span><span class="bola k2"></span>
     </div>
     <div class="kenal-teks">
-      {% if site.data.pengaturan.sedang_belajar.size > 0 %}<p class="status"><span class="nyala" aria-hidden="true"></span>Lagi belajar: {{ site.data.pengaturan.sedang_belajar }}</p>{% endif %}
+      {% if site.data.pengaturan.sedang_belajar.size > 0 %}<p class="status"><span class="nyala" aria-hidden="true"></span><span class="status-teks"><small>Lagi aku pelajari</small>{{ site.data.pengaturan.sedang_belajar }}</span></p>{% endif %}
       <h1>Halo, aku Agus<span class="titik" aria-hidden="true"></span></h1>
       <p class="peran">Pekerja harian yang lagi belajar pakai AI buat bikin konten, semuanya dari HP.</p>
       <div class="kenal-tombol">
@@ -36,7 +36,11 @@ menu: tentang
 
   <section class="isi-tulisan">
     <p class="nomor-bagian"><span>01</span>Ceritaku</p>
-    <p>Sehari-hari aku kerja harian, kadang di kebun kelapa, jadi belajarnya curi-curi waktu. Aku penasaran: bisa nggak orang biasa seperti aku bikin konten bagus cuma pakai HP? Di sini aku catat yang berhasil dan yang gagal, apa adanya.</p>
+    <div class="cerita-kartu">
+      <p>Sehari-hari aku kerja harian, kadang di kebun kelapa, jadi belajarnya curi-curi waktu.</p>
+      <p class="cerita-tanya">Bisa nggak orang biasa seperti aku bikin konten bagus cuma pakai HP?</p>
+      <p>Di sini aku catat yang berhasil dan yang gagal, apa adanya.</p>
+    </div>
   </section>
 
   <section>
