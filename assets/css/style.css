@@ -472,3 +472,18 @@ a.karya:hover{background:#fff;color:var(--tinta)}
 .karya-status.proses{background:var(--krem);color:var(--tinta)}
 .karya-status.gagal{background:#f3d9cf;color:#7a2e12}
 @media (min-width:760px){.daftar-karya{grid-template-columns:repeat(2,1fr)}}
+
+/* Beranda tahap 2 (13 Des 2026): kartu unggulan berisi info, Catatan terbaru ganti 3 kartu menu */
+.unggulan-baris{grid-template-columns:minmax(0,1fr)!important}
+.unggulan{justify-content:flex-start;gap:14px;min-height:0!important}
+.unggulan-info{position:relative;font-size:14px;opacity:.85}
+.unggulan-bawah{margin-top:auto;padding-bottom:4px}
+.terbaru{margin-top:20px;display:flex;flex-direction:column;gap:14px}
+.terbaru h2{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.15}
+.lihat-semua{justify-self:end;display:inline-flex;align-items:center;gap:6px;font-weight:500;text-decoration:none;min-height:44px}
+.lihat-semua svg{width:18px;height:18px}
+@media (min-width:760px){
+  .unggulan{padding:26px 26px 30px}
+  .unggulan-bawah{max-width:720px;padding-right:80px}
+  .terbaru h2{font-size:32px}
+}

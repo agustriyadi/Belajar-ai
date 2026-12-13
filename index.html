@@ -35,9 +35,11 @@ menu: beranda
 
 <section class="wadah unggulan-baris">
   {% if unggulan %}
+  {% assign kata_u = unggulan.content | strip_html | number_of_words %}
   <a class="unggulan" href="{{ unggulan.url | relative_url }}">
     {% if unggulan.gambar %}<img src="{{ unggulan.gambar | relative_url }}" alt="" loading="lazy">{% endif %}
     <span class="pil">{% include ikon.html n="kilau" %}Baru ditulis</span>
+    <span class="unggulan-info">{% include tanggal.html tgl=unggulan.date %} · {{ kata_u | divided_by: 180 | plus: 1 }} menit baca{% if unggulan.label %} · {{ unggulan.label }}{% endif %}</span>
     <span class="unggulan-bawah">
       <span class="unggulan-judul">{{ unggulan.title }}</span>
       <span class="unggulan-ringkas">{{ unggulan.description }}</span>
@@ -45,12 +47,15 @@ menu: beranda
     <span class="bulat">{% include ikon.html n="panah" %}</span>
   </a>
   {% endif %}
-  <nav class="baris-link" aria-label="Jelajahi">
-    <a href="{{ '/semua-catatan/' | relative_url }}"><span class="ikon-kotak">{% include ikon.html n="buku" %}</span><span><b>Semua Catatan</b><small>Semua tulisanku, yang terbaru di atas</small></span>{% include ikon.html n="kanan" %}</a>
-    {% assign ada_resep = site.posts | where: "label", "Resep Prompt" | size %}{% if ada_resep > 0 %}<a href="{{ '/semua-catatan/' | relative_url }}#resep-prompt"><span class="ikon-kotak gelap">{% include ikon.html n="resep" %}</span><span><b>Resep Prompt</b><small>Kalimat perintah ke AI yang sudah aku coba</small></span>{% include ikon.html n="kanan" %}</a>{% endif %}
-    <a href="{{ '/produk/' | relative_url }}"><span class="ikon-kotak gelap">{% include ikon.html n="tas" %}</span><span><b>Produk</b><small>Panduan dan kumpulan prompt dariku</small></span>{% include ikon.html n="kanan" %}</a>
-    <a href="{{ '/tentang/' | relative_url }}"><span class="ikon-kotak">{% include ikon.html n="orang" %}</span><span><b>Tentang Aku</b><small>Siapa aku dan kenapa belajar AI</small></span>{% include ikon.html n="kanan" %}</a>
-  </nav>
+  {% if site.posts.size > 1 %}
+  <div class="terbaru">
+    <h2>Catatan terbaru</h2>
+    <div class="daftar-baris">
+      {% for c in site.posts offset:1 limit:4 %}{% include baris-catatan.html catatan=c ringkas=true %}{% endfor %}
+    </div>
+  </div>
+  {% endif %}
+  {% if unggulan %}<a class="lihat-semua" href="{{ '/semua-catatan/' | relative_url }}">Lihat semua catatan {% include ikon.html n="kanan" %}</a>{% endif %}
 </section>
 
 {% if site.data.karya.karya.size > 0 %}
@@ -79,15 +84,3 @@ menu: beranda
   </div>
 </section>
 {% endif %}
-
-
-{% if site.posts.size > 1 %}
-<section class="wadah bagian">
-  <div class="judul-baris"><h2>Catatan terbaru</h2><a href="{{ '/semua-catatan/' | relative_url }}">Lihat semua</a></div>
-  <div class="daftar-kartu">
-    {% for c in site.posts limit:4 %}{% include kartu.html catatan=c %}{% endfor %}
-  </div>
-</section>
-{% endif %}
-
-
