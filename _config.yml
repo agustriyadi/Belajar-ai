@@ -27,6 +27,9 @@ timezone: Asia/Jakarta
 
 plugins:
   - jekyll-seo-tag
+  # Daftar semua halaman untuk Google (sitemap.xml) dan feed untuk aplikasi RSS (feed.xml).
+  - jekyll-sitemap
+  - jekyll-feed
 
 exclude:
   - README.md
