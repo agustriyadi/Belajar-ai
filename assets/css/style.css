@@ -536,3 +536,13 @@ picture.foto img{width:100%;height:100%;object-fit:cover}
 .bagikan + .panel-ajak{margin-top:20px}
 /* Karyaku satu kartu: selebar kolom */
 @media (min-width:760px){.daftar-karya.satu{max-width:none}}
+
+/* Tahap 7: label kecil lebih terbaca */
+.kartu .label,.baris-info .label{font-size:13px}
+.kartu .kecil,.angka-baris span,.jejak-waktu,.saring-judul{font-size:13px}
+.status-teks small{font-size:12px}
+/* Tahap 7: menu kaki jadi link teks biasa */
+.bawah-menu.bawah-teks{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
+.bawah-menu.bawah-teks a{min-height:40px;padding:0;background:none;border:0;border-radius:0;font-size:15px;color:rgba(251,248,243,.88);text-decoration:underline;text-decoration-color:rgba(251,248,243,.3);text-underline-offset:4px}
+.bawah-menu.bawah-teks a:hover,.bawah-menu.bawah-teks a:focus-visible{background:none;color:#fff;text-decoration-color:var(--oranye)}
+@media (min-width:760px){.bawah-menu.bawah-teks{justify-content:flex-end}}
