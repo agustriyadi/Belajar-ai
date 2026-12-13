@@ -429,3 +429,24 @@ p{margin:0}
 .pk-kosong{font-size:17px;line-height:1.6;color:var(--teks);margin:0}
 .bawah::after,.panel-ajak::after{display:none}
 .sedang{margin-bottom:28px}
+
+/* Pengunjung baru langsung paham (13 Des 2026): judul Beranda bilang isi situs, foto lebih kecil di HP, teks dan target jari lebih besar. */
+.profil h1{font-size:36px;line-height:1.1;display:block;text-wrap:balance;max-width:640px}
+.profil .peran{color:var(--tinta);font-weight:500;margin-top:10px}
+.profil-foto{height:200px}
+.profil .kaca{width:170px;height:170px;margin-left:-105px;top:10px}
+.sosial{top:10px}
+.sosial a{width:44px;height:44px}
+.status-teks small,.saring-judul,.kartu .label,.kartu .kecil,.baris-info .label,.jejak-waktu{font-size:13px}
+.kenal a{display:inline-block;padding:11px 0}
+.kunjungan[hidden]{display:none}
+@media (min-width:760px){
+  .profil h1{font-size:46px}
+  .profil-foto{height:330px}
+  .profil .kaca{width:250px;height:250px;margin-left:-150px;top:20px}
+}
+@media (min-width:1024px){
+  .profil h1{font-size:54px}
+  .profil-foto{height:380px}
+  .profil .kaca{width:300px;height:300px;margin-left:-180px}
+}

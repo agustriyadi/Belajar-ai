@@ -20,15 +20,15 @@ menu: beranda
     {% endif %}
   </div>
   <div class="profil-teks">
-    <h1>Agus <span class="titik" aria-hidden="true"></span></h1>
-    <p class="peran">Kreator Simpanai · belajar AI dan bikin konten</p>
+    <h1>Catatan jujur belajar AI buat bikin konten</h1>
+    <p class="peran">Aku Agus, pekerja harian dan kreator Simpanai.</p>
     <div class="kenalan">
-      <p>Aku kerja harian, sambil belajar pakai AI buat bikin konten.</p>
-      <p class="kenalan-tegas">Di sini aku catat yang berhasil dan yang gagal, apa adanya.</p>
+      <p>Belajarnya curi-curi waktu di sela kerja, kadang di kebun kelapa.</p>
+      <p class="kenalan-tegas">Di sini aku catat yang berhasil dan yang gagal, apa adanya, biar kamu yang baru mulai bisa ikut belajar.</p>
     </div>
     <div class="tombol-dua">
-      {% include tombol-telegram.html %}
-      <a class="tombol kedua" href="{{ '/tentang/' | relative_url }}">{% include ikon.html n="orang" %}Tentang Aku</a>
+      {% if unggulan %}<a class="tombol utama" href="{{ unggulan.url | relative_url }}">{% include ikon.html n="buku" %}Baca catatan terbaru{% include ikon.html n="panah" %}</a>{% endif %}
+      <a class="tombol kedua" href="{{ site.data.pengaturan.telegram_url }}">{% include ikon.html n="telegram" %}Gabung grup Telegram</a>
     </div>
   </div>
 </section>
@@ -64,11 +64,13 @@ menu: beranda
 {% endif %}
 
 
+{% if site.posts.size > 1 %}
 <section class="wadah bagian">
   <div class="judul-baris"><h2>Catatan terbaru</h2><a href="{{ '/semua-catatan/' | relative_url }}">Lihat semua</a></div>
   <div class="daftar-kartu">
     {% for c in site.posts limit:4 %}{% include kartu.html catatan=c %}{% endfor %}
   </div>
 </section>
+{% endif %}
 
 

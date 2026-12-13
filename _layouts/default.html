@@ -19,7 +19,7 @@
 {% assign gc = site.data.pengaturan.goatcounter | strip %}{% if gc.size > 0 %}
 <script data-goatcounter="https://{{ gc }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
-fetch('https://{{ gc }}.goatcounter.com/counter/TOTAL.json').then(r => r.json()).then(d => { document.getElementById('jumlah-kunjungan').textContent = d.count; }).catch(() => {});
+fetch('https://{{ gc }}.goatcounter.com/counter/TOTAL.json').then(r => r.json()).then(d => { var el = document.getElementById('jumlah-kunjungan'); if (el && d.count) { el.textContent = d.count; el.parentNode.hidden = false; } }).catch(() => {});
 </script>
 {% endif %}
 </body>
