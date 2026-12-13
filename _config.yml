@@ -34,6 +34,9 @@ exclude:
   - pratinjau.py
 
 defaults:
+  # Gambar yang muncul saat link dibagikan di WhatsApp, Telegram, dan media sosial (1200x630).
+  - scope: { path: "" }
+    values: { image: /assets/gambar/pratinjau-link.jpg }
   - scope: { path: "", type: posts }
     values: { layout: post }
   - scope: { path: "", type: produk }
