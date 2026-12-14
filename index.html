@@ -61,16 +61,14 @@ menu: beranda
 {% if produk_beranda.size > 0 %}
 <section class="wadah bagian produk-beranda">
   <div class="judul-baris"><h2>Produk</h2></div>
-  <div class="daftar-pb{% if produk_beranda.size == 1 %} satu{% endif %}">
+  <div class="daftar-pb">
     {% for p in produk_beranda limit: 3 %}
     <a class="pb" href="{{ p.url | relative_url }}">
-      <span class="pb-sampul">{% if p.gambar %}<img src="{{ p.gambar | relative_url }}" alt="" width="72" height="72" loading="lazy">{% else %}{% include ikon.html n="tas" %}{% endif %}</span>
+      <span class="pb-sampul">{% if p.gambar %}<img src="{{ p.gambar | relative_url }}" alt="Sampul {{ p.title }}" width="400" height="400" loading="lazy">{% else %}{% include ikon.html n="tas" %}{% endif %}</span>
       <span class="pb-teks">
-        <span class="pb-atas">{% if p.harga.size > 0 %}<span class="pb-harga{% if p.harga == 'Gratis' %} gratis{% endif %}">{{ p.harga }}</span>{% endif %}{% if p.format.size > 0 %}<span class="pb-format">{{ p.format }}</span>{% endif %}</span>
         <b>{{ p.title }}</b>
-        {% if p.link.size == 0 %}<small>Segera hadir</small>{% endif %}
+        <span class="pb-bawah"><span class="pb-harga{% if p.harga == 'Gratis' %} gratis{% endif %}">{{ p.harga }}</span>{% if p.link.size == 0 %}<small>Segera hadir</small>{% else %}<span class="pb-lihat">Lihat{% include ikon.html n="panah" %}</span>{% endif %}</span>
       </span>
-      {% include ikon.html n="kanan" %}
     </a>
     {% endfor %}
   </div>
