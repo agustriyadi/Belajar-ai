@@ -29,7 +29,6 @@ layout: default
       <div class="pk-aksi">
         {% if ada_link > 0 %}<a class="tombol oranye" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.tombol | default: "Beli" }}{% include ikon.html n="panah" %}</a>
         {% else %}<span class="pk-segera besar">Segera hadir</span>{% endif %}
-        <a class="tombol kedua" href="{{ site.data.pengaturan.telegram_url }}">{% include ikon.html n="telegram" %}Tanya dulu</a>
       </div>
     </div>
   </header>
