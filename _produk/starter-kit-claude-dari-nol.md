@@ -5,6 +5,7 @@ harga: "Rp29.000"
 format: "PDF 39 halaman"
 link: "https://lynk.id/agustriyadi/p915wx2dxokn"
 tombol: "Beli di Lynk.id"
+gambar: /assets/gambar/sampul-starter-kit-claude.jpg
 urutan: 2
 contoh: false
 cocok_untuk:

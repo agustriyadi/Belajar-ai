@@ -5,6 +5,7 @@ harga: "Gratis"
 format: "PDF"
 link: "https://lynk.id/agustriyadi/4e13rvjked1e"
 tombol: "Ambil gratis di Lynk.id"
+gambar: /assets/gambar/sampul-10-prompt-claude.jpg
 urutan: 1
 contoh: false
 isi:
