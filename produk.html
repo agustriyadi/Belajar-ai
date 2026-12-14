@@ -23,21 +23,12 @@ menu: produk
     <article class="pk-kartu">
       <a class="pk-sampul" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
         {% if p.gambar %}<img src="{{ p.gambar | relative_url }}" alt="" loading="lazy">
-        {% else %}<span class="pk-sampul-kosong">{% include ikon.html n="tas" %}</span>{% endif %}
-        <span class="pk-harga-pil{% if p.harga == 'Gratis' %} gratis{% endif %}">{{ p.harga }}</span>
+        {% else %}<span class="pk-sampul-kosong">{% include ikon.html n="tas" %}</span>
+        <span class="pk-harga-pil{% if p.harga == 'Gratis' %} gratis{% endif %}">{{ p.harga }}</span>{% endif %}
       </a>
       <div class="pk-isi">
-        {% if p.format %}<span class="pk-format">{{ p.format }}</span>{% endif %}
         <h2><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
-        <p>{{ p.deskripsi }}</p>
-        {% if p.isi.size > 0 %}
-        <ul class="pk-centang">
-          {% for i in p.isi limit: 3 %}<li>{% include ikon.html n="centang" %}<span>{{ i }}</span></li>{% endfor %}
-        </ul>{% endif %}
-        <div class="pk-aksi">
-          <a class="tombol utama" href="{{ p.url | relative_url }}">Lihat isinya{% include ikon.html n="panah" %}</a>
-          {% if p.link.size == 0 %}<span class="pk-segera">Segera hadir</span>{% endif %}
-        </div>
+        <p class="pk-harga-kecil{% if p.harga == 'Gratis' %} gratis{% endif %}">{{ p.harga }}{% if p.link.size == 0 %} <span class="pk-segera">Segera hadir</span>{% endif %}</p>
       </div>
     </article>
   {% endfor %}
