@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-latar: #F4F8FC;
+  --color-sabun: #DCEBFA;
+  --color-nila: #24307A;
+  --color-nila-tua: #1A2360;
+  --color-lemon: #F5E663;
+  --color-tinta: #1B1F3B;
+  --color-redup: #4E5677;
+  --color-garis: #C9D9EC;
+  --font-judul: "Rubik", system-ui, sans-serif;
+  --font-isi: "Golos Text", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--color-latar); color: var(--color-tinta); font-family: var(--font-isi); }
+:focus-visible { outline: 3px solid var(--color-nila); outline-offset: 2px; }
+
+/* Lubang sobekan di tepi nota */
+.lubang { background-image: radial-gradient(circle at 8px 50%, var(--color-latar) 5px, transparent 5.5px); background-size: 16px 16px; background-repeat: repeat-y; }
+
+@keyframes putar { from { transform: rotate(0deg) } to { transform: rotate(720deg) } }
+@keyframes gelembung { 0% { transform: translateY(0); opacity: 0 } 20% { opacity: .9 } 100% { transform: translateY(-90px); opacity: 0 } }

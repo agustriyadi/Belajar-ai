@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup 3 desain premium</title>
+<meta name="claude:search" content="Halaman pembuka tiga mockup website yang bisa diklik: laundry kiloan Cuci Bening, media kit kreator Raka Bercerita, dan portofolio mahasiswa Arsip Nadia. Tiap kartu memakai warna desainnya sendiri dan membuka situs contoh lima layar yang dibangun dengan React, Vite dan Tailwind. Semua usaha dan nama fiktif.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@800&family=Instrument+Serif:ital@0;1&family=Libre+Caslon+Text:ital@0;1&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f0eb,#151412);--ink:light-dark(#1c1b18,#f1eee8);--mut:light-dark(#5d5952,#b5afa5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:40px 16px 56px}
+h1{font:400 clamp(36px,6vw,52px)/1.05 "Instrument Serif",Georgia,serif;margin:0}
+.lead{color:var(--mut);max-width:62ch;margin:12px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:32px}
+a.kartu{display:flex;flex-direction:column;min-height:420px;border-radius:22px;padding:26px;text-decoration:none;position:relative;overflow:hidden;transition:transform .2s}
+a.kartu:hover,a.kartu:focus-visible{transform:translateY(-4px)}
+a.kartu:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.tag{font-size:13px;font-weight:600;align-self:flex-start;border-radius:99px;padding:4px 12px;position:relative}
+.nama{margin:auto 0 6px;font-size:34px;line-height:1.05;position:relative}
+.isi{margin:0;font-size:15px;position:relative}
+.buka{margin-top:18px;font-weight:600;font-size:15px;position:relative}
+.cuci{background:#24307A;color:#fff}.cuci .tag{background:#F5E663;color:#1B1F3B}.cuci .nama{font-family:Rubik,sans-serif;font-weight:800}
+.raka{background:#111;color:#F5F0E6}.raka .tag{background:#D1001F;color:#fff}.raka .nama{font-family:"Instrument Serif",serif;font-size:52px}.raka em{color:#ff5a6e}
+.nadia{background:#EFD9A0;color:#1E1B16}.nadia .tag{background:#2A5DB0;color:#fff}.nadia .nama{font-family:"Libre Caslon Text",serif}
+.gbr{position:absolute;right:-24px;top:56px;width:200px}
+.angka{position:absolute;right:22px;top:70px;text-align:right;font-family:"Instrument Serif",serif;font-size:64px;line-height:1;color:#F5F0E6}
+.angka small{display:block;font:600 13px "Work Sans",sans-serif;color:#cfc8ba}
+.catat{margin-top:28px;font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){a.kartu{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Mockup 3 desain premium</h1>
+  <p class="lead">Tiga situs contoh yang bisa diklik, masing-masing 5 layar. Buka di HP untuk versi HP, di laptop untuk versi desktop.</p>
+  <div class="grid">
+    <a class="kartu cuci" href="laundry/index.html">
+      <span class="tag">B1 · Laundry kiloan</span>
+      <svg class="gbr" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="88" fill="none" stroke="#DCEBFA" stroke-width="14" stroke-dasharray="98 12.6" stroke-linecap="round"/><circle cx="100" cy="100" r="62" fill="#DCEBFA"/><path d="M64 104c14-16 30 10 48-2s22-4 26 6" stroke="#24307A" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="82" cy="80" r="6" fill="#fff"/></svg>
+      <p class="nama">Cuci Bening</p>
+      <p class="isi">Nota cucian dengan drum mesin cuci sebagai pelacak status, label harga berbentuk gantungan baju.</p>
+      <span class="buka">Buka situs contoh</span>
+    </a>
+    <a class="kartu raka" href="kreator/index.html">
+      <span class="tag">B7 · Media kit kreator</span>
+      <p class="angka">48,2 rb<small>pengikut (contoh)</small></p>
+      <p class="nama">Raka <em>Bercerita</em></p>
+      <p class="isi">Sampul majalah dengan angka akun, data penonton, dan menu tarif yang bisa dipilih.</p>
+      <span class="buka">Buka situs contoh</span>
+    </a>
+    <a class="kartu nadia" href="portofolio/index.html">
+      <span class="tag">B8 · Portofolio mahasiswa</span>
+      <svg class="gbr" viewBox="0 0 200 200" aria-hidden="true"><rect x="34" y="34" width="44" height="18" rx="4" fill="#C0392B"/><rect x="20" y="48" width="160" height="60" rx="8" fill="#E3C77E"/><rect x="86" y="74" width="44" height="18" rx="4" fill="#2E7D4F"/><rect x="20" y="88" width="160" height="60" rx="8" fill="#F6E5B5"/><rect x="20" y="130" width="160" height="52" rx="8" fill="#6B4F36"/><rect x="70" y="146" width="60" height="10" rx="5" fill="#3E2C1E"/></svg>
+      <p class="nama">Arsip Nadia</p>
+      <p class="isi">Laci arsip berisi map proyek bertab warna, CV sebagai kartu katalog perpustakaan.</p>
+      <span class="buka">Buka situs contoh</span>
+    </a>
+  </div>
+  <p class="catat">Dibangun dengan React, Vite dan Tailwind CSS sesuai PRD. Semua usaha, nama, angka dan nomor adalah contoh. Konsep desain catatanai.</p>
+</main>
+</body>
+</html>

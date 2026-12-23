@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kertas: #F5F0E6;
+  --color-hitam: #111111;
+  --color-merah: #D1001F;
+  --color-redup: #5B5750;
+  --color-garis: #DDD5C6;
+  --color-krem-tua: #EBE3D3;
+  --font-judul: "Instrument Serif", Georgia, serif;
+  --font-isi: "Manrope", system-ui, sans-serif;
+}
+body { margin: 0; background: var(--color-kertas); color: var(--color-hitam); font-family: var(--font-isi); }
+:focus-visible { outline: 3px solid var(--color-merah); outline-offset: 2px; }
+.titik { flex: 1; border-bottom: 2px dotted var(--color-redup); margin: 0 .5rem .35rem; opacity: .5; min-width: 1.5rem; }
+.foto { background: repeating-linear-gradient(135deg, var(--color-krem-tua) 0 14px, #E4DBC9 14px 28px); }
