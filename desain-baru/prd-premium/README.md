@@ -5,5 +5,6 @@
 - `naik-*.md`: 13 PRD contoh yang dinaikkan ke premium.
 - `baru-*.md`: 10 konsep baru.
 - `mockup/`: kode 3 desain pertama (laundry, media kit kreator, portofolio mahasiswa). Lihat `mockup/README.md`.
+- `animasi-aset/`: riset animasi, rekomendasi gerak per desain, panduan dan skrip mengambil aset bebas lisensi (kunci API tidak disimpan di repo).
 
 Semua usaha, nama dan angka fiktif. PRD 3 desain premium pertama (bengkel, toko emas, apotek) ada di folder `../prd`.

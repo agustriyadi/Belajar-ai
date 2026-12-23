@@ -1,0 +1,86 @@
+{
+  "catatan": "Daftar slot aset per desain untuk alat/ambil-aset.mjs. Semua slot opsional kecuali ditandai wajib. Foto asli milik usaha selalu didahulukan. Kata kunci bahasa Inggris karena Pexels dan Pixabay paling lengkap dalam bahasa Inggris.",
+  "desain": [
+    {"kode": "bengkel", "nama": "Bengkel Piston Jaya", "warna": ["#0B0C07", "#CDF60F"], "slot": [
+      {"id": "onderdil", "jenis": "foto", "q": ["motorcycle spare parts", "spark plug closeup", "motorcycle chain closeup"], "orientasi": "landscape", "orang": false, "dipakai": "Layar Onderdil, kartu barang"}
+    ]},
+    {"kode": "emas", "nama": "Emas Permata Pesisir", "warna": ["#0C1D18", "#C99A63"], "slot": [
+      {"id": "perhiasan", "jenis": "foto", "q": ["gold ring dark background", "gold necklace macro", "gold bracelet black background"], "orientasi": "square", "orang": false, "dipakai": "Etalase, kartu barang (sementara sebelum foto toko)"}
+    ]},
+    {"kode": "apotek", "nama": "Apotek Daun Pandan", "warna": ["#FFFFFF", "#2FA83A"], "slot": [
+      {"id": "rak", "jenis": "foto", "q": ["pharmacy shelf medicine boxes", "pharmacy interior bright"], "orientasi": "landscape", "orang": false, "dipakai": "Layar Kontak, latar kartu apoteker"}
+    ]},
+    {"kode": "01", "nama": "Kopi Tepian Selat", "warna": ["#0F2A3A", "#F2E6D3", "#E8692C"], "slot": [
+      {"id": "pelabuhan", "jenis": "video", "q": ["harbor morning boats", "speedboat pier sunrise", "small port boats calm"], "orientasi": "landscape", "orang": false, "dipakai": "Layar Lokasi, pita video pendek"},
+      {"id": "kopi", "jenis": "foto", "q": ["iced coffee milk palm sugar", "coffee bottle liter", "pouring coffee closeup"], "orientasi": "portrait", "orang": false, "dipakai": "Layar Kopi literan"}
+    ]},
+    {"kode": "02", "nama": "Rumah Kue Anggrek", "warna": ["#FFF6E5", "#5B2A4A"], "slot": [
+      {"id": "kue", "jenis": "foto", "q": ["pineapple tart cookies", "cookies jar top view", "gift box cookies top view"], "orientasi": "square", "orang": false, "dipakai": "Katalog dan Detail kue (sementara)"}
+    ]},
+    {"kode": "04", "nama": "Homestay Pelantar Biru", "warna": ["#EAF2F7", "#123B5A", "#8A5A3B"], "slot": [
+      {"id": "laut", "jenis": "video", "q": ["calm sea under wooden pier", "wooden stilt house water", "sea pier sunset calm"], "orientasi": "landscape", "orang": false, "dipakai": "Layar Sekitar"},
+      {"id": "kamar", "jenis": "foto", "q": ["simple guest room wooden", "homestay bedroom bright"], "orientasi": "landscape", "orang": false, "dipakai": "Detail kamar (sementara)"}
+    ]},
+    {"kode": "05", "nama": "Dapur Sejiran", "warna": ["#FBFAF6", "#2F6B4F"], "slot": [
+      {"id": "nasi-kotak", "jenis": "foto", "q": ["indonesian rice box meal", "nasi box food", "indonesian buffet catering"], "orientasi": "landscape", "orang": false, "dipakai": "Menu minggu ini, Paket"}
+    ]},
+    {"kode": "06", "nama": "Pangkas Bujang", "warna": ["#F4F1EA", "#C8102E", "#1F3C88"], "slot": [
+      {"id": "cukur", "jenis": "video", "q": ["hair clipper closeup", "barber trimming hair closeup"], "orientasi": "portrait", "orang": true, "dipakai": "Layar Model rambut, video pendek"},
+      {"id": "ruang", "jenis": "foto", "q": ["barbershop chair interior", "barber tools on table"], "orientasi": "landscape", "orang": false, "dipakai": "Layar Kapster dan lokasi"}
+    ]},
+    {"kode": "07", "nama": "Klinik Gigi Senyum Pesisir", "warna": ["#FFFFFF", "#0E5E5A"], "slot": [
+      {"id": "ruang", "jenis": "foto", "q": ["dental clinic interior bright empty", "dental chair clean room"], "orientasi": "landscape", "orang": false, "dipakai": "Layar Dokter, latar"}
+    ]},
+    {"kode": "08", "nama": "Bimbel Sinar Ilmu", "warna": ["#FFFDF7", "#1E3A8A"], "slot": [
+      {"id": "belajar", "jenis": "foto", "q": ["students studying together table", "tutor teaching small group"], "orientasi": "landscape", "orang": true, "dipakai": "Kabar bimbel (sementara sebelum foto asli)"}
+    ]},
+    {"kode": "09", "nama": "TB Sumber Kokoh", "warna": ["#E9E8E4", "#17365F", "#FFC20E"], "slot": [
+      {"id": "bahan", "jenis": "foto", "q": ["cement bags stack", "red bricks stack", "paint cans shelf hardware store"], "orientasi": "landscape", "orang": false, "dipakai": "Katalog per kategori"}
+    ]},
+    {"kode": "10", "nama": "Rumbia Selat", "warna": ["#FAF7F0", "#23452F", "#D9C3A0"], "slot": [
+      {"id": "sagu", "jenis": "video", "q": ["sago palm", "sago starch processing", "palm trunk processing"], "orientasi": "landscape", "orang": true, "dipakai": "Perjalanan sagu (utamakan rekaman pengolah sagu sendiri)"},
+      {"id": "mie", "jenis": "foto", "q": ["sago noodles", "glass noodles stir fry", "rice noodles plate"], "orientasi": "square", "orang": false, "dipakai": "Resep"}
+    ]},
+    {"kode": "11", "nama": "Gawai Pulih", "warna": ["#F7F7F5", "#C2410C"], "slot": [
+      {"id": "servis", "jenis": "video", "q": ["smartphone repair closeup", "phone screen replacement", "technician soldering circuit board"], "orientasi": "landscape", "orang": true, "dipakai": "Layar Estimasi"}
+    ]},
+    {"kode": "14", "nama": "Konter Titik Sinyal", "warna": ["#EDEDEA", "#C7321F"], "slot": []},
+    {"kode": "15", "nama": "Bara Pelantar", "warna": ["#1F2A24", "#F3D36B"], "slot": [
+      {"id": "bakar", "jenis": "video", "q": ["grilled fish charcoal smoke", "fish on grill night", "seafood grill flames"], "orientasi": "landscape", "orang": false, "dipakai": "Latar beranda di belakang papan kapur, wajib tombol jeda"},
+      {"id": "ikan", "jenis": "foto", "q": ["fresh fish on ice market", "grilled squid plate", "grilled fish indonesian"], "orientasi": "landscape", "orang": false, "dipakai": "Cara masak, Menu"}
+    ]},
+    {"kode": "16", "nama": "Bugar Selat Gym", "warna": ["#F2F2EF", "#1D4ED8", "#FACC15"], "slot": [
+      {"id": "ruang", "jenis": "foto", "q": ["empty gym interior", "dumbbell rack", "gym floor equipment"], "orientasi": "landscape", "orang": false, "dipakai": "Paket member, Pelatih (latar)"}
+    ]},
+    {"kode": "B1", "nama": "Cuci Bening", "warna": ["#F4F8FC", "#24307A"], "slot": [
+      {"id": "drum", "jenis": "video", "q": ["washing machine drum spinning", "laundry machine closeup"], "orientasi": "square", "orang": false, "dipakai": "Layar Lacak, video kecil"},
+      {"id": "lipat", "jenis": "foto", "q": ["folded clothes stack", "laundry basket clean clothes"], "orientasi": "landscape", "orang": false, "dipakai": "Harga, Langganan"}
+    ]},
+    {"kode": "B2", "nama": "Kelopak Senja", "warna": ["#FBF6EE", "#A4452C", "#7C8F74"], "slot": [
+      {"id": "buket", "jenis": "foto", "q": ["flower bouquet flat lay", "florist wrapping bouquet kraft paper", "dried flowers"], "orientasi": "portrait", "orang": false, "dipakai": "Katalog (sementara)"}
+    ]},
+    {"kode": "B3", "nama": "Ruang Jepret", "warna": ["#121110", "#D7263D"], "slot": [
+      {"id": "demo-portofolio", "jenis": "foto", "q": ["portrait studio lighting", "film camera closeup", "photography studio backdrop"], "orientasi": "portrait", "orang": true, "dipakai": "Demo lembar kontak saja, tidak ikut paket jual"}
+    ]},
+    {"kode": "B4", "nama": "Jahitan Melur", "warna": ["#F7EFE2", "#6E1E2B", "#B8873B"], "slot": [
+      {"id": "jahit", "jenis": "video", "q": ["sewing machine needle closeup", "tailor sewing fabric"], "orientasi": "landscape", "orang": false, "dipakai": "Tentang"},
+      {"id": "kain", "jenis": "foto", "q": ["lace fabric texture", "batik fabric", "measuring tape fabric"], "orientasi": "landscape", "orang": false, "dipakai": "Model"}
+    ]},
+    {"kode": "B5", "nama": "Lintas Selat", "warna": ["#0B2540", "#F26B1D"], "slot": [
+      {"id": "speedboat", "jenis": "video", "q": ["speedboat sea aerial", "fast boat sailing", "ferry boat sea"], "orientasi": "landscape", "orang": false, "dipakai": "Latar di bawah papan jadwal, wajib tombol jeda"}
+    ]},
+    {"kode": "B6", "nama": "Bulu Bersih", "warna": ["#FBF3DC", "#2445A8"], "slot": [
+      {"id": "grooming", "jenis": "foto", "q": ["cat grooming", "dog bath grooming", "pet groomer brushing dog"], "orientasi": "landscape", "orang": false, "dipakai": "Layanan (bukan sebelum/sesudah; itu wajib foto asli)"}
+    ]},
+    {"kode": "B7", "nama": "Raka Bercerita", "warna": ["#F5F0E6", "#D1001F"], "slot": [
+      {"id": "demo-kreator", "jenis": "foto", "q": ["content creator filming smartphone", "ring light desk setup"], "orientasi": "portrait", "orang": true, "dipakai": "Demo sampul saja, tidak ikut paket jual"}
+    ]},
+    {"kode": "B8", "nama": "Arsip Nadia", "warna": ["#F3F1EC", "#EFD9A0"], "slot": []},
+    {"kode": "B9", "nama": "Kebun Atap", "warna": ["#F5F7F0", "#2F6B2F"], "slot": [
+      {"id": "sayur", "jenis": "foto", "q": ["hydroponic lettuce", "rooftop vegetable garden", "fresh vegetables wooden crate"], "orientasi": "landscape", "orang": false, "dipakai": "Langganan, Panen"}
+    ]},
+    {"kode": "B10", "nama": "Tinta Pesisir", "warna": ["#FFFFFF", "#111111"], "slot": [
+      {"id": "sablon", "jenis": "video", "q": ["screen printing t-shirt", "squeegee ink screen print", "printing press"], "orientasi": "landscape", "orang": false, "dipakai": "Latar bagian Kaos, wajib tombol jeda"}
+    ]}
+  ]
+}
